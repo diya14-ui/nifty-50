@@ -1,0 +1,4 @@
+model,cv_accuracy_mean,cv_accuracy_std,test_accuracy
+Logistic Regression,0.748,0.077,0.811
+Random Forest,0.694,0.06,0.676
+Decision Tree,0.667,0.05,0.649
