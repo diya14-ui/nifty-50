@@ -1,0 +1,251 @@
+﻿nse_symbol,financial_year,company_name,status,extraction_status,core_fields_found,basis_PL,basis_BS,VERIFIED_ON_PAGE,NOT_FOUND_ON_PAGE,DERIVED_NOT_CHECKED,qa_flags,verification_status
+ADANIENT,FY_2021_22,Adani Enterprises Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,13.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ADANIENT,FY_2022_23,Adani Enterprises Ltd.,READY,POOR,2,consolidated,,6.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+ADANIENT,FY_2023_24,Adani Enterprises Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,14.0,0.0,1.0,prior_col_differs_from_previous_year[total_income](restated or misread),FLAGGED_REVIEW
+ADANIENT,FY_2024_25,Adani Enterprises Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ADANIENT,FY_2025_26,Adani Enterprises Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ADANIPORTS,FY_2021_22,Adani Ports and Special Economic Zone Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ADANIPORTS,FY_2022_23,Adani Ports and Special Economic Zone Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat,total_assets,total_equity](restated or misread)",FLAGGED_REVIEW
+ADANIPORTS,FY_2023_24,Adani Ports and Special Economic Zone Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ADANIPORTS,FY_2024_25,Adani Ports and Special Economic Zone Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ADANIPORTS,FY_2025_26,Adani Ports and Special Economic Zone Ltd.,READY,PARTIAL,4,consolidated,consolidated,13.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+APOLLOHOSP,FY_2021_22,Apollo Hospitals Enterprise Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,MANUALLY_VERIFIED
+APOLLOHOSP,FY_2022_23,Apollo Hospitals Enterprise Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+APOLLOHOSP,FY_2023_24,Apollo Hospitals Enterprise Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+APOLLOHOSP,FY_2024_25,Apollo Hospitals Enterprise Ltd.,READY,PARTIAL,3,,unspecified,9.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+APOLLOHOSP,FY_2025_26,Apollo Hospitals Enterprise Ltd.,READY,PARTIAL,3,,standalone,8.0,0.0,1.0,prior_col_differs_from_previous_year[total_assets](restated or misread),FLAGGED_MANUALLY_CHECKED
+ASIANPAINT,FY_2021_22,Asian Paints Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,11.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ASIANPAINT,FY_2022_23,Asian Paints Ltd.,READY,PARTIAL,3,consolidated,,9.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+ASIANPAINT,FY_2023_24,Asian Paints Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ASIANPAINT,FY_2024_25,Asian Paints Ltd.,READY,PARTIAL,4,unspecified,unspecified,13.0,0.0,1.0,"prior_col_differs_from_previous_year[total_income,pat,total_assets](restated or misread)",FLAGGED_REVIEW
+ASIANPAINT,FY_2025_26,Asian Paints Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,"prior_col_differs_from_previous_year[total_income,pat,total_assets](restated or misread);value_rejected",FLAGGED_REVIEW
+AXISBANK,FY_2021_22,Axis Bank Ltd.,READY,PARTIAL,3,consolidated,consolidated,12.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+AXISBANK,FY_2022_23,Axis Bank Ltd.,READY,POOR,2,consolidated,,11.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+AXISBANK,FY_2023_24,Axis Bank Ltd.,READY,POOR,2,standalone,,11.0,0.0,0.0,prior_col_differs_from_previous_year[pat](restated or misread),UNRESOLVED_POOR_EXTRACTION
+AXISBANK,FY_2024_25,Axis Bank Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated];prior_col_differs_from_previous_year[pat](restated or misread)",FLAGGED_REVIEW
+AXISBANK,FY_2025_26,Axis Bank Ltd.,READY,PARTIAL,4,consolidated,consolidated,12.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+BAJAJ-AUTO,FY_2021_22,Bajaj Auto Ltd.,READY,POOR,2,consolidated,consolidated,13.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+BAJAJ-AUTO,FY_2022_23,Bajaj Auto Ltd.,READY,POOR,2,standalone,standalone,11.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+BAJAJ-AUTO,FY_2023_24,Bajaj Auto Ltd.,READY,POOR,2,consolidated,consolidated,13.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+BAJAJ-AUTO,FY_2024_25,Bajaj Auto Ltd.,READY,PARTIAL,3,consolidated,consolidated,13.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+BAJAJ-AUTO,FY_2025_26,Bajaj Auto Ltd.,READY,PARTIAL,3,consolidated,consolidated,13.0,0.0,0.0,prior_col_differs_from_previous_year[total_assets](restated or misread),FLAGGED_REVIEW
+BAJAJFINSV,FY_2021_22,Bajaj Finserv Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+BAJAJFINSV,FY_2022_23,Bajaj Finserv Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,MANUALLY_VERIFIED
+BAJAJFINSV,FY_2023_24,Bajaj Finserv Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,MANUALLY_VERIFIED
+BAJAJFINSV,FY_2024_25,Bajaj Finserv Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,MANUALLY_VERIFIED
+BAJAJFINSV,FY_2025_26,Bajaj Finserv Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,MANUALLY_VERIFIED
+BAJFINANCE,FY_2021_22,Bajaj Finance Ltd.,READY,PARTIAL,3,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+BAJFINANCE,FY_2022_23,Bajaj Finance Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+BAJFINANCE,FY_2023_24,Bajaj Finance Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+BAJFINANCE,FY_2024_25,Bajaj Finance Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+BAJFINANCE,FY_2025_26,Bajaj Finance Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+BEL,FY_2021_22,Bharat Electronics Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+BEL,FY_2022_23,Bharat Electronics Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,0.0,prior_col_differs_from_previous_year[total_income](restated or misread);value_rejected,FLAGGED_REVIEW
+BEL,FY_2023_24,Bharat Electronics Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,0.0,value_rejected,FLAGGED_REVIEW
+BEL,FY_2024_25,Bharat Electronics Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,0.0,value_rejected,FLAGGED_REVIEW
+BEL,FY_2025_26,Bharat Electronics Ltd.,READY,PARTIAL,4,consolidated,consolidated,10.0,0.0,0.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated];prior_col_differs_from_previous_year[pat](restated or misread)",FLAGGED_REVIEW
+BHARTIARTL,FY_2021_22,Bharti Airtel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,value_rejected,FLAGGED_REVIEW
+BHARTIARTL,FY_2022_23,Bharti Airtel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,value_rejected,FLAGGED_REVIEW
+BHARTIARTL,FY_2023_24,Bharti Airtel Ltd.,READY,PARTIAL,3,consolidated,consolidated,12.0,0.0,1.0,prior_col_differs_from_previous_year[pat](restated or misread);value_rejected,FLAGGED_REVIEW
+BHARTIARTL,FY_2024_25,Bharti Airtel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,value_rejected,FLAGGED_REVIEW
+BHARTIARTL,FY_2025_26,Bharti Airtel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,value_rejected,FLAGGED_REVIEW
+BSE,FY_2021_22,BSE Ltd.,READY,PARTIAL,4,consolidated,consolidated,13.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+BSE,FY_2022_23,BSE Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+BSE,FY_2023_24,BSE Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+BSE,FY_2024_25,BSE Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+BSE,FY_2025_26,BSE Ltd.,READY,PARTIAL,3,consolidated,consolidated,17.0,0.0,0.0,value_rejected,FLAGGED_REVIEW
+CIPLA,FY_2021_22,Cipla Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+CIPLA,FY_2022_23,Cipla Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,prior_col_differs_from_previous_year[pat](restated or misread),FLAGGED_REVIEW
+CIPLA,FY_2023_24,Cipla Ltd.,READY,POOR,2,standalone,,8.0,0.0,0.0,"prior_col_differs_from_previous_year[revenue_from_operations,pat](restated or misread);value_rejected",UNRESOLVED_POOR_EXTRACTION
+CIPLA,FY_2024_25,Cipla Ltd.,READY,POOR,2,standalone,,4.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+CIPLA,FY_2025_26,Cipla Ltd.,READY,PARTIAL,4,consolidated,consolidated,15.0,0.0,1.0,prior_col_differs_from_previous_year[revenue_from_operations](restated or misread),FLAGGED_REVIEW
+COALINDIA,FY_2021_22,Coal India Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+COALINDIA,FY_2022_23,Coal India Ltd.,READY,PARTIAL,3,consolidated,,9.0,0.0,0.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat](restated or misread)",FLAGGED_REVIEW
+COALINDIA,FY_2023_24,Coal India Ltd.,READY,PARTIAL,4,consolidated,consolidated,13.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+COALINDIA,FY_2024_25,Coal India Ltd.,READY,PARTIAL,3,,consolidated,7.0,0.0,0.0,"mixed_statement_basis[CF=standalone,BS=consolidated]",FLAGGED_REVIEW
+COALINDIA,FY_2025_26,Coal India Ltd.,READY,PARTIAL,3,,consolidated,8.0,0.0,0.0,prior_col_differs_from_previous_year[total_equity](restated or misread);value_rejected,FLAGGED_REVIEW
+DRREDDY,FY_2021_22,Dr. Reddy's Laboratories Ltd.,READY,PARTIAL,3,consolidated,consolidated,7.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+DRREDDY,FY_2022_23,Dr. Reddy's Laboratories Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,"prior_col_differs_from_previous_year[pat,total_assets](restated or misread)",FLAGGED_REVIEW
+DRREDDY,FY_2023_24,Dr. Reddy's Laboratories Ltd.,READY,PARTIAL,3,consolidated,consolidated,8.0,0.0,1.0,prior_col_differs_from_previous_year[total_income](restated or misread),FLAGGED_REVIEW
+DRREDDY,FY_2024_25,Dr. Reddy's Laboratories Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,prior_col_differs_from_previous_year[total_income](restated or misread),FLAGGED_REVIEW
+DRREDDY,FY_2025_26,Dr. Reddy's Laboratories Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,value_rejected,FLAGGED_REVIEW
+EICHERMOT,FY_2021_22,Eicher Motors Ltd.,READY,PARTIAL,3,,consolidated,8.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+EICHERMOT,FY_2022_23,Eicher Motors Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+EICHERMOT,FY_2023_24,Eicher Motors Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+EICHERMOT,FY_2024_25,Eicher Motors Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+EICHERMOT,FY_2025_26,Eicher Motors Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ETERNAL,FY_2021_22,Eternal Ltd.,READY,PARTIAL,4,consolidated,consolidated,13.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+ETERNAL,FY_2022_23,Eternal Ltd.,READY,PARTIAL,4,consolidated,consolidated,13.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ETERNAL,FY_2023_24,Eternal Ltd.,READY,POOR,2,,standalone,5.0,0.0,0.0,prior_col_differs_from_previous_year[total_equity](restated or misread),UNRESOLVED_POOR_EXTRACTION
+ETERNAL,FY_2024_25,Eternal Ltd.,READY,COMPLETE_CORE,5,standalone,standalone,16.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+ETERNAL,FY_2025_26,Eternal Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,0.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated];prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat,total_equity](restated or misread)",FLAGGED_REVIEW
+GRASIM,FY_2021_22,Grasim Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+GRASIM,FY_2022_23,Grasim Industries Ltd.,READY,PARTIAL,3,,standalone,6.0,0.0,1.0,"prior_col_differs_from_previous_year[total_assets,total_equity](restated or misread)",FLAGGED_REVIEW
+GRASIM,FY_2023_24,Grasim Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,"prior_col_differs_from_previous_year[total_assets,total_equity](restated or misread)",FLAGGED_REVIEW
+GRASIM,FY_2024_25,Grasim Industries Ltd.,READY,PARTIAL,3,consolidated,consolidated,8.0,0.0,0.0,"prior_col_differs_from_previous_year[revenue_from_operations,pat](restated or misread);value_rejected",FLAGGED_REVIEW
+GRASIM,FY_2025_26,Grasim Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,prior_col_differs_from_previous_year[pat](restated or misread),FLAGGED_REVIEW
+HCLTECH,FY_2021_22,HCL Technologies Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+HCLTECH,FY_2022_23,HCL Technologies Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+HCLTECH,FY_2023_24,HCL Technologies Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,13.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat](restated or misread)",FLAGGED_REVIEW
+HCLTECH,FY_2024_25,HCL Technologies Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,13.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+HCLTECH,FY_2025_26,HCL Technologies Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat](restated or misread)",FLAGGED_REVIEW
+HDFCBANK,FY_2021_22,HDFC Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,11.0,0.0,2.0,,MANUALLY_VERIFIED
+HDFCBANK,FY_2022_23,HDFC Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,11.0,0.0,2.0,,MANUALLY_VERIFIED
+HDFCBANK,FY_2023_24,HDFC Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,12.0,0.0,1.0,,MANUALLY_VERIFIED
+HDFCBANK,FY_2024_25,HDFC Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,12.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+HDFCBANK,FY_2025_26,HDFC Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,12.0,0.0,2.0,,MANUALLY_VERIFIED
+HDFCLIFE,FY_2021_22,HDFC Life Insurance Company Ltd.,READY,PARTIAL,4,consolidated,consolidated,8.0,0.0,0.0,,MANUAL_CHECK_FOUND_ISSUES
+HDFCLIFE,FY_2022_23,HDFC Life Insurance Company Ltd.,READY,PARTIAL,4,consolidated,consolidated,9.0,0.0,0.0,,MANUAL_CHECK_FOUND_ISSUES
+HDFCLIFE,FY_2023_24,HDFC Life Insurance Company Ltd.,READY,PARTIAL,4,consolidated,consolidated,9.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated]",MANUAL_CHECK_FOUND_ISSUES
+HDFCLIFE,FY_2024_25,HDFC Life Insurance Company Ltd.,READY,PARTIAL,4,unspecified,standalone,10.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+HDFCLIFE,FY_2025_26,HDFC Life Insurance Company Ltd.,READY,PARTIAL,4,unspecified,standalone,10.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+HINDALCO,FY_2021_22,Hindalco Industries Ltd.,READY,POOR,1,consolidated,,11.0,0.0,0.0,value_rejected,UNRESOLVED_POOR_EXTRACTION
+HINDALCO,FY_2022_23,Hindalco Industries Ltd.,READY,PARTIAL,3,consolidated,consolidated,13.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+HINDALCO,FY_2023_24,Hindalco Industries Ltd.,READY,PARTIAL,3,consolidated,consolidated,15.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+HINDALCO,FY_2024_25,Hindalco Industries Ltd.,READY,PARTIAL,3,consolidated,consolidated,15.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+HINDALCO,FY_2025_26,Hindalco Industries Ltd.,READY,PARTIAL,3,consolidated,consolidated,16.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+HINDUNILVR,FY_2021_22,Hindustan Unilever Ltd.,READY,PARTIAL,4,consolidated,consolidated,12.0,0.0,0.0,,MANUAL_CHECK_FOUND_ISSUES
+HINDUNILVR,FY_2022_23,Hindustan Unilever Ltd.,READY,PARTIAL,4,consolidated,consolidated,13.0,0.0,1.0,prior_col_differs_from_previous_year[revenue_from_operations](restated or misread),FLAGGED_MANUALLY_CHECKED
+HINDUNILVR,FY_2023_24,Hindustan Unilever Ltd.,READY,PARTIAL,4,consolidated,consolidated,15.0,0.0,1.0,,MANUALLY_VERIFIED
+HINDUNILVR,FY_2024_25,Hindustan Unilever Ltd.,READY,PARTIAL,3,unspecified,standalone,14.0,0.0,0.0,,MANUAL_CHECK_FOUND_ISSUES
+HINDUNILVR,FY_2025_26,Hindustan Unilever Ltd.,READY,PARTIAL,3,standalone,standalone,14.0,0.0,0.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income](restated or misread);value_rejected",FLAGGED_MANUALLY_CHECKED
+ICICIBANK,FY_2021_22,ICICI Bank Ltd.,READY,PARTIAL,4,unspecified,unspecified,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ICICIBANK,FY_2022_23,ICICI Bank Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,"prior_col_differs_from_previous_year[total_income,pat,total_assets](restated or misread)",FLAGGED_REVIEW
+ICICIBANK,FY_2023_24,ICICI Bank Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ICICIBANK,FY_2024_25,ICICI Bank Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated]",FLAGGED_REVIEW
+ICICIBANK,FY_2025_26,ICICI Bank Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated]",FLAGGED_REVIEW
+INDIGO,FY_2021_22,InterGlobe Aviation Ltd.,READY,PARTIAL,4,consolidated,consolidated,15.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+INDIGO,FY_2022_23,InterGlobe Aviation Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+INDIGO,FY_2023_24,InterGlobe Aviation Ltd.,READY,PARTIAL,3,,unspecified,6.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+INDIGO,FY_2024_25,InterGlobe Aviation Ltd.,READY,COMPLETE_CORE,5,unspecified,standalone,16.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+INDIGO,FY_2025_26,InterGlobe Aviation Ltd.,READY,PARTIAL,3,,unspecified,7.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+INFY,FY_2021_22,Infosys Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,0.0,,MANUALLY_VERIFIED
+INFY,FY_2022_23,Infosys Ltd.,READY,PARTIAL,3,,consolidated,7.0,0.0,0.0,,MANUALLY_VERIFIED
+INFY,FY_2023_24,Infosys Ltd.,READY,COMPLETE_CORE,5,consolidated,standalone,15.0,0.0,0.0,"mixed_statement_basis[CF=consolidated,PL=consolidated,BS=standalone]",FLAGGED_MANUALLY_CHECKED
+INFY,FY_2024_25,Infosys Ltd.,READY,COMPLETE_CORE,5,consolidated,standalone,14.0,0.0,0.0,"mixed_statement_basis[CF=consolidated,PL=consolidated,BS=standalone]",FLAGGED_MANUALLY_CHECKED
+INFY,FY_2025_26,Infosys Ltd.,READY,COMPLETE_CORE,5,consolidated,standalone,14.0,0.0,0.0,"mixed_statement_basis[CF=consolidated,PL=consolidated,BS=standalone]",FLAGGED_MANUALLY_CHECKED
+ITC,FY_2021_22,ITC Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ITC,FY_2022_23,ITC Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ITC,FY_2023_24,ITC Ltd.,READY,PARTIAL,4,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ITC,FY_2024_25,ITC Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat](restated or misread)",FLAGGED_REVIEW
+ITC,FY_2025_26,ITC Ltd.,READY,PARTIAL,4,standalone,standalone,16.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,total_assets](restated or misread)",FLAGGED_REVIEW
+JIOFIN,FY_2021_22,Jio Financial Services Ltd.,NO_CLEAN_PDF (missing),NO_CLEAN_PDF (missing),0,,,,,,,UNAVAILABLE_DOCUMENTED
+JIOFIN,FY_2022_23,Jio Financial Services Ltd.,NO_CLEAN_PDF (missing),NO_CLEAN_PDF (missing),0,,,,,,,UNAVAILABLE_DOCUMENTED
+JIOFIN,FY_2023_24,Jio Financial Services Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,14.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+JIOFIN,FY_2024_25,Jio Financial Services Ltd.,READY,POOR,2,consolidated,consolidated,7.0,0.0,0.0,prior_col_differs_from_previous_year[total_assets](restated or misread);value_rejected,UNRESOLVED_POOR_EXTRACTION
+JIOFIN,FY_2025_26,Jio Financial Services Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+JSWSTEEL,FY_2021_22,JSW Steel Ltd.,READY,COMPLETE_CORE,5,consolidated,standalone,18.0,0.0,1.0,"mixed_statement_basis[CF=consolidated,PL=consolidated,BS=standalone]",FLAGGED_REVIEW
+JSWSTEEL,FY_2022_23,JSW Steel Ltd.,READY,COMPLETE_CORE,5,consolidated,standalone,18.0,0.0,1.0,"mixed_statement_basis[CF=consolidated,PL=consolidated,BS=standalone]",FLAGGED_REVIEW
+JSWSTEEL,FY_2023_24,JSW Steel Ltd.,READY,PARTIAL,3,consolidated,,13.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+JSWSTEEL,FY_2024_25,JSW Steel Ltd.,READY,PARTIAL,3,consolidated,,13.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+JSWSTEEL,FY_2025_26,JSW Steel Ltd.,READY,PARTIAL,3,consolidated,,12.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+KOTAKBANK,FY_2021_22,Kotak Mahindra Bank Ltd.,READY,PARTIAL,3,consolidated,consolidated,8.0,0.0,1.0,value_rejected,MANUAL_CHECK_FOUND_ISSUES
+KOTAKBANK,FY_2022_23,Kotak Mahindra Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,11.0,0.0,1.0,prior_col_differs_from_previous_year[total_income](restated or misread),FLAGGED_MANUALLY_CHECKED
+KOTAKBANK,FY_2023_24,Kotak Mahindra Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,12.0,0.0,2.0,,MANUALLY_VERIFIED
+KOTAKBANK,FY_2024_25,Kotak Mahindra Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,12.0,0.0,2.0,,MANUAL_CHECK_FOUND_ISSUES
+KOTAKBANK,FY_2025_26,Kotak Mahindra Bank Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,12.0,0.0,2.0,,MANUALLY_VERIFIED
+LT,FY_2021_22,Larsen & Toubro Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+LT,FY_2022_23,Larsen & Toubro Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+LT,FY_2023_24,Larsen & Toubro Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+LT,FY_2024_25,Larsen & Toubro Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+LT,FY_2025_26,Larsen & Toubro Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+M&M,FY_2021_22,Mahindra & Mahindra Ltd.,READY,PARTIAL,3,standalone,standalone,9.0,0.0,0.0,value_rejected,MANUAL_CHECK_FOUND_ISSUES
+M&M,FY_2022_23,Mahindra & Mahindra Ltd.,READY,COMPLETE_CORE,5,consolidated,standalone,16.0,0.0,0.0,"mixed_statement_basis[CF=consolidated,PL=consolidated,BS=standalone]",MANUAL_CHECK_FOUND_ISSUES
+M&M,FY_2023_24,Mahindra & Mahindra Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated];value_rejected",MANUAL_CHECK_FOUND_ISSUES
+M&M,FY_2024_25,Mahindra & Mahindra Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated]",MANUAL_CHECK_FOUND_ISSUES
+M&M,FY_2025_26,Mahindra & Mahindra Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated]",MANUAL_CHECK_FOUND_ISSUES
+MARUTI,FY_2021_22,Maruti Suzuki India Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+MARUTI,FY_2022_23,Maruti Suzuki India Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,prior_col_differs_from_previous_year[pat](restated or misread),FLAGGED_REVIEW
+MARUTI,FY_2023_24,Maruti Suzuki India Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,"prior_col_differs_from_previous_year[total_assets,total_equity](restated or misread)",FLAGGED_REVIEW
+MARUTI,FY_2024_25,Maruti Suzuki India Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+MARUTI,FY_2025_26,Maruti Suzuki India Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+MAXHEALTH,FY_2021_22,Max Healthcare Institute Ltd.,READY,PARTIAL,3,,standalone,7.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+MAXHEALTH,FY_2022_23,Max Healthcare Institute Ltd.,READY,PARTIAL,4,consolidated,consolidated,17.0,0.0,1.0,prior_col_differs_from_previous_year[total_assets](restated or misread);value_rejected,FLAGGED_MANUALLY_CHECKED
+MAXHEALTH,FY_2023_24,Max Healthcare Institute Ltd.,READY,POOR,1,consolidated,consolidated,9.0,0.0,1.0,value_rejected,MANUAL_CHECK_FOUND_ISSUES
+MAXHEALTH,FY_2024_25,Max Healthcare Institute Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+MAXHEALTH,FY_2025_26,Max Healthcare Institute Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,1.0,prior_col_differs_from_previous_year[revenue_from_operations](restated or misread),FLAGGED_MANUALLY_CHECKED
+NESTLEIND,FY_2021_22,Nestle India Ltd.,NO_CLEAN_PDF (missing),NO_CLEAN_PDF (missing),0,,,,,,,UNAVAILABLE_DOCUMENTED
+NESTLEIND,FY_2022_23,Nestle India Ltd.,NO_CLEAN_PDF (missing),NO_CLEAN_PDF (missing),0,,,,,,,UNAVAILABLE_DOCUMENTED
+NESTLEIND,FY_2023_24,Nestle India Ltd.,READY,COMPLETE_CORE,5,unspecified,unspecified,16.0,0.0,1.0,,MANUALLY_VERIFIED
+NESTLEIND,FY_2024_25,Nestle India Ltd.,READY,COMPLETE_CORE,5,unspecified,standalone,16.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+NESTLEIND,FY_2025_26,Nestle India Ltd.,READY,COMPLETE_CORE,5,standalone,standalone,16.0,0.0,1.0,prior_col_differs_from_previous_year[pat](restated or misread),FLAGGED_MANUALLY_CHECKED
+NTPC,FY_2021_22,NTPC Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,MANUALLY_VERIFIED
+NTPC,FY_2022_23,NTPC Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+NTPC,FY_2023_24,NTPC Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+NTPC,FY_2024_25,NTPC Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,MANUALLY_VERIFIED
+NTPC,FY_2025_26,NTPC Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,MANUALLY_VERIFIED
+ONGC,FY_2021_22,Oil & Natural Gas Corporation Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ONGC,FY_2022_23,Oil & Natural Gas Corporation Ltd.,READY,PARTIAL,3,consolidated,consolidated,14.0,0.0,0.0,prior_col_differs_from_previous_year[total_assets](restated or misread);value_rejected,FLAGGED_REVIEW
+ONGC,FY_2023_24,Oil & Natural Gas Corporation Ltd.,READY,PARTIAL,3,consolidated,consolidated,15.0,0.0,0.0,prior_col_differs_from_previous_year[pat](restated or misread);value_rejected,FLAGGED_REVIEW
+ONGC,FY_2024_25,Oil & Natural Gas Corporation Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat](restated or misread)",FLAGGED_REVIEW
+ONGC,FY_2025_26,Oil & Natural Gas Corporation Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat,total_assets,total_equity](restated or misread)",FLAGGED_REVIEW
+POWERGRID,FY_2021_22,Power Grid Corporation of India Ltd.,READY,POOR,2,,standalone,7.0,0.0,1.0,,UNRESOLVED_POOR_EXTRACTION
+POWERGRID,FY_2022_23,Power Grid Corporation of India Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+POWERGRID,FY_2023_24,Power Grid Corporation of India Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+POWERGRID,FY_2024_25,Power Grid Corporation of India Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+POWERGRID,FY_2025_26,Power Grid Corporation of India Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,prior_col_differs_from_previous_year[total_assets](restated or misread),FLAGGED_REVIEW
+RELIANCE,FY_2021_22,Reliance Industries Ltd.,READY,PARTIAL,4,consolidated,consolidated,15.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+RELIANCE,FY_2022_23,Reliance Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,"pat_gt_revenue;prior_col_differs_from_previous_year[revenue_from_operations,total_income](restated or misread);value_rejected",FLAGGED_MANUALLY_CHECKED
+RELIANCE,FY_2023_24,Reliance Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,pat_gt_revenue;value_rejected,MANUAL_CHECK_FOUND_ISSUES
+RELIANCE,FY_2024_25,Reliance Industries Ltd.,READY,PARTIAL,4,consolidated,consolidated,12.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+RELIANCE,FY_2025_26,Reliance Industries Ltd.,READY,PARTIAL,3,consolidated,consolidated,10.0,0.0,1.0,"prior_col_differs_from_previous_year[total_assets,total_equity](restated or misread)",FLAGGED_MANUALLY_CHECKED
+SBILIFE,FY_2021_22,SBI Life Insurance Company Ltd.,READY,PARTIAL,3,,unspecified,6.0,0.0,0.0,,MANUALLY_VERIFIED
+SBILIFE,FY_2022_23,SBI Life Insurance Company Ltd.,READY,PARTIAL,3,,unspecified,7.0,0.0,0.0,,MANUALLY_VERIFIED
+SBILIFE,FY_2023_24,SBI Life Insurance Company Ltd.,READY,POOR,1,,,3.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+SBILIFE,FY_2024_25,SBI Life Insurance Company Ltd.,READY,POOR,2,,unspecified,6.0,0.0,1.0,value_rejected,MANUAL_CHECK_FOUND_ISSUES
+SBILIFE,FY_2025_26,SBI Life Insurance Company Ltd.,READY,POOR,1,,unspecified,6.0,0.0,1.0,value_rejected,UNRESOLVED_POOR_EXTRACTION
+SBIN,FY_2021_22,State Bank of India,READY,PARTIAL,4,standalone,standalone,8.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+SBIN,FY_2022_23,State Bank of India,READY,PARTIAL,4,unspecified,consolidated,8.0,0.0,1.0,"prior_col_differs_from_previous_year[total_income,pat,total_assets](restated or misread)",MANUAL_CHECK_FOUND_ISSUES
+SBIN,FY_2023_24,State Bank of India,READY,PARTIAL,4,standalone,standalone,9.0,0.0,1.0,"mixed_statement_basis[CF=consolidated,PL=standalone,BS=standalone];prior_col_differs_from_previous_year[total_assets](restated or misread)",MANUAL_CHECK_FOUND_ISSUES
+SBIN,FY_2024_25,State Bank of India,READY,COMPLETE_CORE,5,unspecified,standalone,10.0,0.0,3.0,,MANUALLY_VERIFIED
+SBIN,FY_2025_26,State Bank of India,READY,PARTIAL,4,unspecified,standalone,9.0,0.0,3.0,,MANUALLY_VERIFIED
+SHRIRAMFIN,FY_2021_22,Shriram Finance Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+SHRIRAMFIN,FY_2022_23,Shriram Finance Ltd.,READY,PARTIAL,3,consolidated,consolidated,14.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+SHRIRAMFIN,FY_2023_24,Shriram Finance Ltd.,READY,PARTIAL,3,consolidated,consolidated,15.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+SHRIRAMFIN,FY_2024_25,Shriram Finance Ltd.,READY,COMPLETE_CORE,5,unspecified,unspecified,18.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat,total_assets](restated or misread)",FLAGGED_REVIEW
+SHRIRAMFIN,FY_2025_26,Shriram Finance Ltd.,READY,POOR,2,,unspecified,8.0,0.0,1.0,value_rejected,UNRESOLVED_POOR_EXTRACTION
+SUNPHARMA,FY_2021_22,Sun Pharmaceutical Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+SUNPHARMA,FY_2022_23,Sun Pharmaceutical Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+SUNPHARMA,FY_2023_24,Sun Pharmaceutical Industries Ltd.,READY,PARTIAL,4,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+SUNPHARMA,FY_2024_25,Sun Pharmaceutical Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+SUNPHARMA,FY_2025_26,Sun Pharmaceutical Industries Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TATACONSUM,FY_2021_22,Tata Consumer Products Ltd.,READY,POOR,2,consolidated,consolidated,8.0,0.0,0.0,,UNRESOLVED_POOR_EXTRACTION
+TATACONSUM,FY_2022_23,Tata Consumer Products Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,prior_col_differs_from_previous_year[total_assets](restated or misread),FLAGGED_REVIEW
+TATACONSUM,FY_2023_24,Tata Consumer Products Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TATACONSUM,FY_2024_25,Tata Consumer Products Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TATACONSUM,FY_2025_26,Tata Consumer Products Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,"mixed_statement_basis[CF=standalone,PL=consolidated,BS=consolidated]",FLAGGED_REVIEW
+TATASTEEL,FY_2021_22,Tata Steel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TATASTEEL,FY_2022_23,Tata Steel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TATASTEEL,FY_2023_24,Tata Steel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,18.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TATASTEEL,FY_2024_25,Tata Steel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TATASTEEL,FY_2025_26,Tata Steel Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,19.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TCS,FY_2021_22,Tata Consultancy Services Ltd.,READY,PARTIAL,4,consolidated,consolidated,15.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+TCS,FY_2022_23,Tata Consultancy Services Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+TCS,FY_2023_24,Tata Consultancy Services Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+TCS,FY_2024_25,Tata Consultancy Services Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+TCS,FY_2025_26,Tata Consultancy Services Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,0.0,,AUTO_VERIFIED_NO_FLAGS
+TECHM,FY_2021_22,Tech Mahindra Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TECHM,FY_2022_23,Tech Mahindra Ltd.,READY,PARTIAL,3,consolidated,standalone,16.0,0.0,0.0,"mixed_statement_basis[CF=consolidated,PL=consolidated,BS=standalone];prior_col_differs_from_previous_year[total_assets,total_equity](restated or misread);value_rejected",FLAGGED_REVIEW
+TECHM,FY_2023_24,Tech Mahindra Ltd.,READY,COMPLETE_CORE,5,standalone,standalone,16.0,0.0,0.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat](restated or misread)",FLAGGED_REVIEW
+TECHM,FY_2024_25,Tech Mahindra Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat,total_assets,total_equity](restated or misread)",FLAGGED_REVIEW
+TECHM,FY_2025_26,Tech Mahindra Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TITAN,FY_2021_22,Titan Company Ltd.,READY,POOR,2,standalone,unspecified,11.0,0.0,1.0,,UNRESOLVED_POOR_EXTRACTION
+TITAN,FY_2022_23,Titan Company Ltd.,READY,POOR,2,standalone,unspecified,11.0,0.0,1.0,,UNRESOLVED_POOR_EXTRACTION
+TITAN,FY_2023_24,Titan Company Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income](restated or misread)",FLAGGED_REVIEW
+TITAN,FY_2024_25,Titan Company Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TITAN,FY_2025_26,Titan Company Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+TMPV,FY_2021_22,Tata Motors Passenger Vehicles Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,value_rejected,FLAGGED_REVIEW
+TMPV,FY_2022_23,Tata Motors Passenger Vehicles Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,value_rejected,FLAGGED_REVIEW
+TMPV,FY_2023_24,Tata Motors Passenger Vehicles Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,prior_col_differs_from_previous_year[pat](restated or misread);value_rejected,FLAGGED_REVIEW
+TMPV,FY_2024_25,Tata Motors Passenger Vehicles Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,"prior_col_differs_from_previous_year[total_income,pat](restated or misread)",FLAGGED_REVIEW
+TMPV,FY_2025_26,Tata Motors Passenger Vehicles Ltd.,READY,PARTIAL,4,consolidated,consolidated,15.0,0.0,1.0,"prior_col_differs_from_previous_year[revenue_from_operations,total_income,pat](restated or misread)",FLAGGED_REVIEW
+TRENT,FY_2021_22,Trent Ltd.,READY,POOR,2,standalone,standalone,9.0,0.0,1.0,value_rejected,MANUAL_CHECK_FOUND_ISSUES
+TRENT,FY_2022_23,Trent Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,15.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+TRENT,FY_2023_24,Trent Ltd.,READY,COMPLETE_CORE,5,consolidated,consolidated,16.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+TRENT,FY_2024_25,Trent Ltd.,READY,PARTIAL,3,standalone,unspecified,9.0,0.0,1.0,,MANUAL_CHECK_FOUND_ISSUES
+TRENT,FY_2025_26,Trent Ltd.,READY,PARTIAL,3,,standalone,7.0,0.0,1.0,"prior_col_differs_from_previous_year[total_assets,total_equity](restated or misread)",FLAGGED_MANUALLY_CHECKED
+ULTRACEMCO,FY_2021_22,UltraTech Cement Ltd.,READY,PARTIAL,4,consolidated,consolidated,17.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ULTRACEMCO,FY_2022_23,UltraTech Cement Ltd.,READY,POOR,2,standalone,standalone,10.0,0.0,1.0,prior_col_differs_from_previous_year[total_assets](restated or misread);value_rejected,UNRESOLVED_POOR_EXTRACTION
+ULTRACEMCO,FY_2023_24,UltraTech Cement Ltd.,READY,POOR,2,standalone,standalone,8.0,0.0,0.0,value_rejected,UNRESOLVED_POOR_EXTRACTION
+ULTRACEMCO,FY_2024_25,UltraTech Cement Ltd.,READY,PARTIAL,4,consolidated,consolidated,16.0,0.0,1.0,,AUTO_VERIFIED_NO_FLAGS
+ULTRACEMCO,FY_2025_26,UltraTech Cement Ltd.,READY,PARTIAL,4,consolidated,consolidated,17.0,0.0,1.0,prior_col_differs_from_previous_year[pat](restated or misread),FLAGGED_REVIEW

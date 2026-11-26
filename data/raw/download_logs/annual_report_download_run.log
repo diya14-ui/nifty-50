@@ -1,0 +1,1531 @@
+2026-11-26 12:01:41,108 | INFO    | ============================================================
+2026-11-26 12:01:41,108 | INFO    | NIFTY 50 ANNUAL REPORT DOWNLOADER
+2026-11-26 12:01:41,108 | INFO    | ============================================================
+2026-11-26 12:01:41,108 | INFO    | TEST_MODE = True
+2026-11-26 12:01:41,120 | INFO    | Companies to process: 1
+2026-11-26 12:01:41,120 | INFO    | Financial years: 5
+2026-11-26 12:01:41,989 | INFO    | ------------------------------------------------------------
+2026-11-26 12:01:41,989 | INFO    | Processing: RELIANCE
+2026-11-26 12:01:42,299 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:01:42,303 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:01:42,379 | INFO    | Downloading RELIANCE FY_2022_23 (report 1)...
+2026-11-26 12:01:42,647 | WARNING | UNAVAILABLE ON NSE (HTTP 404): RELIANCE FY_2022_23
+2026-11-26 12:01:42,650 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:01:42,689 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:01:42,720 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:01:43,789 | INFO    | ============================================================
+2026-11-26 12:01:43,789 | INFO    | RUN SUMMARY
+2026-11-26 12:01:43,790 | INFO    | ============================================================
+2026-11-26 12:01:43,791 | INFO    | DOWNLOADED:          0
+2026-11-26 12:01:43,791 | INFO    | ALREADY_DOWNLOADED:  4
+2026-11-26 12:01:43,792 | INFO    | NOT_FOUND:           0
+2026-11-26 12:01:43,792 | INFO    | UNAVAILABLE_ON_NSE:  1
+2026-11-26 12:01:43,793 | INFO    | FAILED:              0
+2026-11-26 12:01:43,794 | INFO    | Log rows in total: 5 | duplicate keys: 0
+2026-11-26 12:01:43,795 | INFO    | Download log: C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_log.csv
+2026-11-26 12:01:43,795 | INFO    | Run log:      C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_run.log
+2026-11-26 12:01:43,795 | INFO    | PROCESS COMPLETED
+2026-11-26 12:02:22,652 | INFO    | ============================================================
+2026-11-26 12:02:22,653 | INFO    | NIFTY 50 ANNUAL REPORT DOWNLOADER
+2026-11-26 12:02:22,653 | INFO    | ============================================================
+2026-11-26 12:02:22,653 | INFO    | TEST_MODE = True
+2026-11-26 12:02:22,667 | INFO    | Companies to process: 1
+2026-11-26 12:02:22,667 | INFO    | Financial years: 5
+2026-11-26 12:02:23,410 | INFO    | ------------------------------------------------------------
+2026-11-26 12:02:23,411 | INFO    | Processing: RELIANCE
+2026-11-26 12:02:23,627 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:02:23,632 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:02:23,709 | INFO    | Downloading RELIANCE FY_2022_23 (report 1)...
+2026-11-26 12:02:23,883 | WARNING | UNAVAILABLE ON NSE (HTTP 404): RELIANCE FY_2022_23
+2026-11-26 12:02:23,886 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:02:23,933 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:02:23,959 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:02:25,019 | INFO    | ============================================================
+2026-11-26 12:02:25,019 | INFO    | RUN SUMMARY
+2026-11-26 12:02:25,019 | INFO    | ============================================================
+2026-11-26 12:02:25,020 | INFO    | DOWNLOADED:          0
+2026-11-26 12:02:25,021 | INFO    | ALREADY_DOWNLOADED:  4
+2026-11-26 12:02:25,021 | INFO    | NOT_FOUND:           0
+2026-11-26 12:02:25,022 | INFO    | UNAVAILABLE_ON_NSE:  1
+2026-11-26 12:02:25,023 | INFO    | FAILED:              0
+2026-11-26 12:02:25,025 | INFO    | Log rows in total: 5 | duplicate keys: 0
+2026-11-26 12:02:25,025 | INFO    | Download log: C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_log.csv
+2026-11-26 12:02:25,025 | INFO    | Run log:      C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_run.log
+2026-11-26 12:02:25,025 | INFO    | PROCESS COMPLETED
+2026-11-26 12:03:02,712 | INFO    | ============================================================
+2026-11-26 12:03:02,712 | INFO    | NIFTY 50 ANNUAL REPORT DOWNLOADER
+2026-11-26 12:03:02,712 | INFO    | ============================================================
+2026-11-26 12:03:02,712 | INFO    | TEST_MODE = True
+2026-11-26 12:03:02,724 | INFO    | Companies to process: 1
+2026-11-26 12:03:02,724 | INFO    | Financial years: 5
+2026-11-26 12:03:03,325 | INFO    | ------------------------------------------------------------
+2026-11-26 12:03:03,325 | INFO    | Processing: RELIANCE
+2026-11-26 12:03:03,471 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:03:03,474 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:03:03,533 | INFO    | Downloading RELIANCE FY_2022_23 (report 1)...
+2026-11-26 12:03:03,820 | WARNING | UNAVAILABLE ON NSE (HTTP 404): RELIANCE FY_2022_23
+2026-11-26 12:03:03,822 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:03:03,856 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:03:03,881 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:03:04,916 | INFO    | ============================================================
+2026-11-26 12:03:04,916 | INFO    | RUN SUMMARY
+2026-11-26 12:03:04,917 | INFO    | ============================================================
+2026-11-26 12:03:04,918 | INFO    | DOWNLOADED:          0
+2026-11-26 12:03:04,918 | INFO    | ALREADY_DOWNLOADED:  4
+2026-11-26 12:03:04,919 | INFO    | NOT_FOUND:           0
+2026-11-26 12:03:04,919 | INFO    | UNAVAILABLE_ON_NSE:  1
+2026-11-26 12:03:04,920 | INFO    | FAILED:              0
+2026-11-26 12:03:04,922 | INFO    | Log rows in total: 5 | duplicate keys: 0
+2026-11-26 12:03:04,922 | INFO    | Download log: C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_log.csv
+2026-11-26 12:03:04,922 | INFO    | Run log:      C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_run.log
+2026-11-26 12:03:04,922 | INFO    | PROCESS COMPLETED
+2026-11-26 12:18:14,351 | INFO    | ============================================================
+2026-11-26 12:18:14,352 | INFO    | NIFTY 50 ANNUAL REPORT DOWNLOADER
+2026-11-26 12:18:14,352 | INFO    | ============================================================
+2026-11-26 12:18:14,352 | INFO    | TEST_MODE = True
+2026-11-26 12:18:14,371 | INFO    | Companies to process: 1
+2026-11-26 12:18:14,371 | INFO    | Financial years: 5
+2026-11-26 12:18:14,372 | INFO    | Free disk space: 243.3 GB
+2026-11-26 12:18:16,396 | INFO    | ------------------------------------------------------------
+2026-11-26 12:18:16,397 | INFO    | Processing: RELIANCE
+2026-11-26 12:18:16,773 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:18:16,778 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:18:16,819 | INFO    | Downloading RELIANCE FY_2022_23 (report 1)...
+2026-11-26 12:18:16,978 | WARNING | UNAVAILABLE ON NSE (HTTP 404): RELIANCE FY_2022_23
+2026-11-26 12:18:16,983 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:18:17,015 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:18:17,038 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:18:19,081 | INFO    | ============================================================
+2026-11-26 12:18:19,081 | INFO    | RUN SUMMARY
+2026-11-26 12:18:19,081 | INFO    | ============================================================
+2026-11-26 12:18:19,082 | INFO    | DOWNLOADED:          0
+2026-11-26 12:18:19,083 | INFO    | ALREADY_DOWNLOADED:  4
+2026-11-26 12:18:19,084 | INFO    | NOT_FOUND:           0
+2026-11-26 12:18:19,084 | INFO    | UNAVAILABLE_ON_NSE:  1
+2026-11-26 12:18:19,085 | INFO    | FAILED:              0
+2026-11-26 12:18:19,088 | INFO    | Log rows in total: 5 | duplicate keys: 0
+2026-11-26 12:18:19,088 | INFO    | Download log: C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_log.csv
+2026-11-26 12:18:19,089 | INFO    | Run log:      C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_run.log
+2026-11-26 12:18:19,089 | INFO    | PROCESS COMPLETED
+2026-11-26 12:21:51,051 | INFO    | ============================================================
+2026-11-26 12:21:51,052 | INFO    | NIFTY 50 ANNUAL REPORT DOWNLOADER
+2026-11-26 12:21:51,052 | INFO    | ============================================================
+2026-11-26 12:21:51,052 | INFO    | TEST_MODE = False
+2026-11-26 12:21:51,075 | INFO    | Companies to process: 50
+2026-11-26 12:21:51,075 | INFO    | Financial years: 5
+2026-11-26 12:21:51,076 | INFO    | Free disk space: 243.1 GB
+2026-11-26 12:21:52,038 | INFO    | ------------------------------------------------------------
+2026-11-26 12:21:52,038 | INFO    | Processing: ADANIENT
+2026-11-26 12:21:52,127 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:21:52,128 | INFO    | Downloading ADANIENT FY_2021_22 (report 1)...
+2026-11-26 12:21:59,171 | INFO    | SUCCESS: ADANIENT.pdf
+2026-11-26 12:21:59,269 | INFO    | Downloading ADANIENT FY_2022_23 (report 1)...
+2026-11-26 12:22:04,736 | INFO    | SUCCESS: ADANIENT.pdf
+2026-11-26 12:22:04,758 | INFO    | Downloading ADANIENT FY_2023_24 (report 1)...
+2026-11-26 12:22:10,485 | INFO    | SUCCESS: ADANIENT.pdf
+2026-11-26 12:22:10,518 | INFO    | Downloading ADANIENT FY_2024_25 (report 1)...
+2026-11-26 12:22:15,869 | INFO    | SUCCESS: ADANIENT.pdf
+2026-11-26 12:22:15,904 | INFO    | Downloading ADANIENT FY_2025_26 (report 1)...
+2026-11-26 12:22:19,755 | INFO    | SUCCESS: ADANIENT.pdf
+2026-11-26 12:22:21,840 | INFO    | ------------------------------------------------------------
+2026-11-26 12:22:21,841 | INFO    | Processing: ADANIPORTS
+2026-11-26 12:22:22,232 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:22:22,232 | INFO    | Downloading ADANIPORTS FY_2021_22 (report 1)...
+2026-11-26 12:22:24,173 | ERROR   | FAILED: ADANIPORTS FY_2021_22 -> BadZipFile: File is not a zip file
+2026-11-26 12:22:24,174 | INFO    | Downloading ADANIPORTS FY_2022_23 (report 1)...
+2026-11-26 12:22:26,707 | ERROR   | FAILED: ADANIPORTS FY_2022_23 -> BadZipFile: File is not a zip file
+2026-11-26 12:22:26,707 | INFO    | Downloading ADANIPORTS FY_2023_24 (report 1)...
+2026-11-26 12:22:32,465 | INFO    | SUCCESS: ADANIPORTS.pdf
+2026-11-26 12:22:32,543 | INFO    | Downloading ADANIPORTS FY_2024_25 (report 1)...
+2026-11-26 12:22:36,979 | INFO    | SUCCESS: ADANIPORTS.pdf
+2026-11-26 12:22:37,016 | INFO    | Downloading ADANIPORTS FY_2025_26 (report 1)...
+2026-11-26 12:22:43,396 | INFO    | SUCCESS: ADANIPORTS.pdf
+2026-11-26 12:22:45,460 | INFO    | ------------------------------------------------------------
+2026-11-26 12:22:45,460 | INFO    | Processing: APOLLOHOSP
+2026-11-26 12:22:45,657 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:22:45,658 | INFO    | Downloading APOLLOHOSP FY_2021_22 (report 1)...
+2026-11-26 12:22:49,379 | INFO    | SUCCESS: APOLLOHOSP.pdf
+2026-11-26 12:22:49,416 | INFO    | Downloading APOLLOHOSP FY_2022_23 (report 1)...
+2026-11-26 12:22:51,058 | ERROR   | FAILED: APOLLOHOSP FY_2022_23 -> BadZipFile: File is not a zip file
+2026-11-26 12:22:51,059 | INFO    | Downloading APOLLOHOSP FY_2023_24 (report 1)...
+2026-11-26 12:22:57,042 | INFO    | SUCCESS: APOLLOHOSP.pdf
+2026-11-26 12:22:57,085 | INFO    | Downloading APOLLOHOSP FY_2024_25 (report 1)...
+2026-11-26 12:22:59,605 | INFO    | SUCCESS: APOLLOHOSP.pdf
+2026-11-26 12:22:59,629 | INFO    | Downloading APOLLOHOSP FY_2025_26 (report 1)...
+2026-11-26 12:23:04,082 | INFO    | SUCCESS: APOLLOHOSP.pdf
+2026-11-26 12:23:04,119 | INFO    | Downloading APOLLOHOSP FY_2025_26 (report 2)...
+2026-11-26 12:23:05,800 | INFO    | SUCCESS: APOLLOHOSP_2.pdf
+2026-11-26 12:23:07,818 | INFO    | ------------------------------------------------------------
+2026-11-26 12:23:07,818 | INFO    | Processing: ASIANPAINT
+2026-11-26 12:23:08,407 | INFO    | Reports listed by NSE (all years): 19
+2026-11-26 12:23:08,407 | INFO    | Downloading ASIANPAINT FY_2021_22 (report 1)...
+2026-11-26 12:23:11,276 | INFO    | SUCCESS: ASIANPAINT.pdf
+2026-11-26 12:23:11,299 | INFO    | Downloading ASIANPAINT FY_2022_23 (report 1)...
+2026-11-26 12:23:16,697 | INFO    | SUCCESS: ASIANPAINT.pdf
+2026-11-26 12:23:16,723 | INFO    | Downloading ASIANPAINT FY_2023_24 (report 1)...
+2026-11-26 12:23:23,363 | INFO    | SUCCESS: ASIANPAINT.pdf
+2026-11-26 12:23:23,410 | INFO    | Downloading ASIANPAINT FY_2024_25 (report 1)...
+2026-11-26 12:23:34,425 | INFO    | SUCCESS: ASIANPAINT.pdf
+2026-11-26 12:23:34,489 | INFO    | Downloading ASIANPAINT FY_2025_26 (report 1)...
+2026-11-26 12:23:41,839 | INFO    | SUCCESS: ASIANPAINT.pdf
+2026-11-26 12:23:43,929 | INFO    | ------------------------------------------------------------
+2026-11-26 12:23:43,929 | INFO    | Processing: AXISBANK
+2026-11-26 12:23:44,124 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:23:44,124 | INFO    | Downloading AXISBANK FY_2021_22 (report 1)...
+2026-11-26 12:23:52,850 | INFO    | SUCCESS: AXISBANK.pdf
+2026-11-26 12:23:52,942 | INFO    | Downloading AXISBANK FY_2022_23 (report 1)...
+2026-11-26 12:23:55,448 | INFO    | SUCCESS: AXISBANK.pdf
+2026-11-26 12:23:55,469 | INFO    | Downloading AXISBANK FY_2023_24 (report 1)...
+2026-11-26 12:23:58,460 | INFO    | SUCCESS: AXISBANK.pdf
+2026-11-26 12:23:58,484 | INFO    | Downloading AXISBANK FY_2024_25 (report 1)...
+2026-11-26 12:24:01,196 | INFO    | SUCCESS: AXISBANK.pdf
+2026-11-26 12:24:01,218 | INFO    | Downloading AXISBANK FY_2025_26 (report 1)...
+2026-11-26 12:24:04,584 | INFO    | SUCCESS: AXISBANK.pdf
+2026-11-26 12:24:06,604 | INFO    | ------------------------------------------------------------
+2026-11-26 12:24:06,604 | INFO    | Processing: BSE
+2026-11-26 12:24:06,860 | INFO    | Reports listed by NSE (all years): 9
+2026-11-26 12:24:06,860 | INFO    | Downloading BSE FY_2021_22 (report 1)...
+2026-11-26 12:24:16,574 | ERROR   | FAILED: BSE FY_2021_22 -> BadZipFile: File is not a zip file
+2026-11-26 12:24:16,575 | WARNING | NOT FOUND: BSE - FY_2022_23
+2026-11-26 12:24:16,575 | INFO    | Downloading BSE FY_2023_24 (report 1)...
+2026-11-26 12:24:21,976 | INFO    | SUCCESS: BSE.pdf
+2026-11-26 12:24:22,036 | INFO    | Downloading BSE FY_2024_25 (report 1)...
+2026-11-26 12:24:28,393 | INFO    | SUCCESS: BSE.pdf
+2026-11-26 12:24:28,465 | INFO    | Downloading BSE FY_2025_26 (report 1)...
+2026-11-26 12:24:31,971 | INFO    | SUCCESS: BSE.pdf
+2026-11-26 12:24:34,017 | INFO    | ------------------------------------------------------------
+2026-11-26 12:24:34,017 | INFO    | Processing: BAJAJ-AUTO
+2026-11-26 12:24:34,238 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:24:34,238 | INFO    | Downloading BAJAJ-AUTO FY_2021_22 (report 1)...
+2026-11-26 12:24:37,133 | INFO    | SUCCESS: BAJAJ-AUTO.pdf
+2026-11-26 12:24:37,162 | INFO    | Downloading BAJAJ-AUTO FY_2022_23 (report 1)...
+2026-11-26 12:24:40,373 | INFO    | SUCCESS: BAJAJ-AUTO.pdf
+2026-11-26 12:24:40,394 | INFO    | Downloading BAJAJ-AUTO FY_2023_24 (report 1)...
+2026-11-26 12:24:44,348 | INFO    | SUCCESS: BAJAJ-AUTO.pdf
+2026-11-26 12:24:44,387 | INFO    | Downloading BAJAJ-AUTO FY_2024_25 (report 1)...
+2026-11-26 12:24:48,012 | INFO    | SUCCESS: BAJAJ-AUTO.pdf
+2026-11-26 12:24:48,049 | INFO    | Downloading BAJAJ-AUTO FY_2025_26 (report 1)...
+2026-11-26 12:24:53,498 | INFO    | SUCCESS: BAJAJ-AUTO.pdf
+2026-11-26 12:24:55,547 | INFO    | ------------------------------------------------------------
+2026-11-26 12:24:55,547 | INFO    | Processing: BAJFINANCE
+2026-11-26 12:24:56,835 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:24:56,836 | INFO    | Downloading BAJFINANCE FY_2021_22 (report 1)...
+2026-11-26 12:25:01,996 | INFO    | SUCCESS: BAJFINANCE.pdf
+2026-11-26 12:25:02,042 | INFO    | Downloading BAJFINANCE FY_2022_23 (report 1)...
+2026-11-26 12:25:05,421 | INFO    | SUCCESS: BAJFINANCE.pdf
+2026-11-26 12:25:05,452 | INFO    | Downloading BAJFINANCE FY_2023_24 (report 1)...
+2026-11-26 12:25:10,670 | INFO    | SUCCESS: BAJFINANCE.pdf
+2026-11-26 12:25:10,713 | INFO    | Downloading BAJFINANCE FY_2024_25 (report 1)...
+2026-11-26 12:25:14,085 | INFO    | SUCCESS: BAJFINANCE.pdf
+2026-11-26 12:25:14,116 | INFO    | Downloading BAJFINANCE FY_2025_26 (report 1)...
+2026-11-26 12:25:20,968 | INFO    | SUCCESS: BAJFINANCE.pdf
+2026-11-26 12:25:23,016 | INFO    | ------------------------------------------------------------
+2026-11-26 12:25:23,016 | INFO    | Processing: BAJAJFINSV
+2026-11-26 12:25:23,237 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:25:23,237 | INFO    | Downloading BAJAJFINSV FY_2021_22 (report 1)...
+2026-11-26 12:25:26,779 | INFO    | SUCCESS: BAJAJFINSV.pdf
+2026-11-26 12:25:26,798 | INFO    | Downloading BAJAJFINSV FY_2022_23 (report 1)...
+2026-11-26 12:25:30,879 | INFO    | SUCCESS: BAJAJFINSV.pdf
+2026-11-26 12:25:30,918 | INFO    | Downloading BAJAJFINSV FY_2023_24 (report 1)...
+2026-11-26 12:25:37,786 | INFO    | SUCCESS: BAJAJFINSV.pdf
+2026-11-26 12:25:37,830 | INFO    | Downloading BAJAJFINSV FY_2024_25 (report 1)...
+2026-11-26 12:25:40,250 | INFO    | SUCCESS: BAJAJFINSV.pdf
+2026-11-26 12:25:40,259 | INFO    | Downloading BAJAJFINSV FY_2025_26 (report 1)...
+2026-11-26 12:25:45,170 | INFO    | SUCCESS: BAJAJFINSV.pdf
+2026-11-26 12:25:47,208 | INFO    | ------------------------------------------------------------
+2026-11-26 12:25:47,208 | INFO    | Processing: BEL
+2026-11-26 12:25:47,458 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:25:47,459 | INFO    | Downloading BEL FY_2021_22 (report 1)...
+2026-11-26 12:25:49,425 | INFO    | SUCCESS: BEL.pdf
+2026-11-26 12:25:49,443 | INFO    | Downloading BEL FY_2022_23 (report 1)...
+2026-11-26 12:25:54,314 | INFO    | SUCCESS: BEL.pdf
+2026-11-26 12:25:54,339 | INFO    | Downloading BEL FY_2023_24 (report 1)...
+2026-11-26 12:25:57,619 | INFO    | SUCCESS: BEL.pdf
+2026-11-26 12:25:57,644 | INFO    | Downloading BEL FY_2024_25 (report 1)...
+2026-11-26 12:26:01,090 | INFO    | SUCCESS: BEL.pdf
+2026-11-26 12:26:01,123 | INFO    | Downloading BEL FY_2025_26 (report 1)...
+2026-11-26 12:26:05,635 | INFO    | SUCCESS: BEL.pdf
+2026-11-26 12:26:07,682 | INFO    | ------------------------------------------------------------
+2026-11-26 12:26:07,683 | INFO    | Processing: BHARTIARTL
+2026-11-26 12:26:07,925 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:26:07,926 | INFO    | Downloading BHARTIARTL FY_2021_22 (report 1)...
+2026-11-26 12:26:11,319 | INFO    | SUCCESS: BHARTIARTL.pdf
+2026-11-26 12:26:11,358 | INFO    | Downloading BHARTIARTL FY_2022_23 (report 1)...
+2026-11-26 12:26:14,358 | INFO    | SUCCESS: BHARTIARTL.pdf
+2026-11-26 12:26:14,383 | INFO    | Downloading BHARTIARTL FY_2023_24 (report 1)...
+2026-11-26 12:26:22,366 | INFO    | SUCCESS: BHARTIARTL.pdf
+2026-11-26 12:26:22,413 | INFO    | Downloading BHARTIARTL FY_2024_25 (report 1)...
+2026-11-26 12:26:26,865 | INFO    | SUCCESS: BHARTIARTL.pdf
+2026-11-26 12:26:26,900 | INFO    | Downloading BHARTIARTL FY_2025_26 (report 1)...
+2026-11-26 12:26:32,376 | INFO    | SUCCESS: BHARTIARTL.pdf
+2026-11-26 12:26:34,424 | INFO    | ------------------------------------------------------------
+2026-11-26 12:26:34,424 | INFO    | Processing: CIPLA
+2026-11-26 12:26:34,664 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:26:34,664 | INFO    | Downloading CIPLA FY_2021_22 (report 1)...
+2026-11-26 12:26:40,508 | INFO    | SUCCESS: CIPLA.pdf
+2026-11-26 12:26:40,554 | INFO    | Downloading CIPLA FY_2022_23 (report 1)...
+2026-11-26 12:26:44,672 | INFO    | SUCCESS: CIPLA.pdf
+2026-11-26 12:26:44,697 | INFO    | Downloading CIPLA FY_2023_24 (report 1)...
+2026-11-26 12:26:47,745 | INFO    | SUCCESS: CIPLA.pdf
+2026-11-26 12:26:47,790 | INFO    | Downloading CIPLA FY_2024_25 (report 1)...
+2026-11-26 12:26:49,242 | INFO    | SUCCESS: CIPLA.pdf
+2026-11-26 12:26:49,251 | INFO    | Downloading CIPLA FY_2025_26 (report 1)...
+2026-11-26 12:26:53,514 | INFO    | SUCCESS: CIPLA.pdf
+2026-11-26 12:26:55,555 | INFO    | ------------------------------------------------------------
+2026-11-26 12:26:55,555 | INFO    | Processing: COALINDIA
+2026-11-26 12:26:55,813 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:26:55,814 | INFO    | Downloading COALINDIA FY_2021_22 (report 1)...
+2026-11-26 12:26:57,401 | ERROR   | FAILED: COALINDIA FY_2021_22 -> BadZipFile: File is not a zip file
+2026-11-26 12:26:57,402 | INFO    | Downloading COALINDIA FY_2022_23 (report 1)...
+2026-11-26 12:27:00,537 | INFO    | SUCCESS: COALINDIA.pdf
+2026-11-26 12:27:00,565 | INFO    | Downloading COALINDIA FY_2023_24 (report 1)...
+2026-11-26 12:27:04,404 | INFO    | SUCCESS: COALINDIA.pdf
+2026-11-26 12:27:04,442 | INFO    | Downloading COALINDIA FY_2024_25 (report 1)...
+2026-11-26 12:27:08,852 | INFO    | SUCCESS: COALINDIA.pdf
+2026-11-26 12:27:08,895 | INFO    | Downloading COALINDIA FY_2025_26 (report 1)...
+2026-11-26 12:27:12,722 | INFO    | SUCCESS: COALINDIA.pdf
+2026-11-26 12:27:14,767 | INFO    | ------------------------------------------------------------
+2026-11-26 12:27:14,767 | INFO    | Processing: DRREDDY
+2026-11-26 12:27:14,937 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:27:14,938 | INFO    | Downloading DRREDDY FY_2021_22 (report 1)...
+2026-11-26 12:27:19,875 | INFO    | SUCCESS: DRREDDY.pdf
+2026-11-26 12:27:19,918 | INFO    | Downloading DRREDDY FY_2022_23 (report 1)...
+2026-11-26 12:27:23,417 | INFO    | SUCCESS: DRREDDY.pdf
+2026-11-26 12:27:23,455 | INFO    | Downloading DRREDDY FY_2023_24 (report 1)...
+2026-11-26 12:27:28,677 | INFO    | SUCCESS: DRREDDY.pdf
+2026-11-26 12:27:28,719 | INFO    | Downloading DRREDDY FY_2024_25 (report 1)...
+2026-11-26 12:27:30,461 | INFO    | SUCCESS: DRREDDY.pdf
+2026-11-26 12:27:30,470 | INFO    | Downloading DRREDDY FY_2025_26 (report 1)...
+2026-11-26 12:27:35,355 | INFO    | SUCCESS: DRREDDY.pdf
+2026-11-26 12:27:37,410 | INFO    | ------------------------------------------------------------
+2026-11-26 12:27:37,410 | INFO    | Processing: EICHERMOT
+2026-11-26 12:27:37,630 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:27:37,631 | INFO    | Downloading EICHERMOT FY_2021_22 (report 1)...
+2026-11-26 12:27:40,255 | INFO    | SUCCESS: EICHERMOT.pdf
+2026-11-26 12:27:40,278 | INFO    | Downloading EICHERMOT FY_2022_23 (report 1)...
+2026-11-26 12:27:44,111 | ERROR   | FAILED: EICHERMOT FY_2022_23 -> BadZipFile: File is not a zip file
+2026-11-26 12:27:44,111 | INFO    | Downloading EICHERMOT FY_2023_24 (report 1)...
+2026-11-26 12:27:49,361 | INFO    | SUCCESS: EICHERMOT.pdf
+2026-11-26 12:27:49,395 | INFO    | Downloading EICHERMOT FY_2024_25 (report 1)...
+2026-11-26 12:27:54,505 | INFO    | SUCCESS: EICHERMOT.pdf
+2026-11-26 12:27:54,574 | INFO    | Downloading EICHERMOT FY_2025_26 (report 1)...
+2026-11-26 12:28:00,284 | INFO    | SUCCESS: EICHERMOT.pdf
+2026-11-26 12:28:02,329 | INFO    | ------------------------------------------------------------
+2026-11-26 12:28:02,329 | INFO    | Processing: ETERNAL
+2026-11-26 12:28:02,587 | INFO    | Reports listed by NSE (all years): 5
+2026-11-26 12:28:02,588 | INFO    | Downloading ETERNAL FY_2021_22 (report 1)...
+2026-11-26 12:28:09,701 | INFO    | SUCCESS: ETERNAL.pdf
+2026-11-26 12:28:09,749 | INFO    | Downloading ETERNAL FY_2022_23 (report 1)...
+2026-11-26 12:28:14,441 | ERROR   | FAILED: ETERNAL FY_2022_23 -> BadZipFile: File is not a zip file
+2026-11-26 12:28:14,442 | INFO    | Downloading ETERNAL FY_2023_24 (report 1)...
+2026-11-26 12:28:25,898 | INFO    | SUCCESS: ETERNAL.pdf
+2026-11-26 12:28:26,007 | INFO    | Downloading ETERNAL FY_2024_25 (report 1)...
+2026-11-26 12:28:35,210 | INFO    | SUCCESS: ETERNAL.pdf
+2026-11-26 12:28:35,320 | INFO    | Downloading ETERNAL FY_2025_26 (report 1)...
+2026-11-26 12:28:44,050 | INFO    | SUCCESS: ETERNAL.pdf
+2026-11-26 12:28:46,131 | INFO    | ------------------------------------------------------------
+2026-11-26 12:28:46,131 | INFO    | Processing: GRASIM
+2026-11-26 12:28:46,370 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:28:46,371 | INFO    | Downloading GRASIM FY_2021_22 (report 1)...
+2026-11-26 12:28:54,040 | INFO    | SUCCESS: GRASIM.pdf
+2026-11-26 12:28:54,070 | INFO    | Downloading GRASIM FY_2022_23 (report 1)...
+2026-11-26 12:29:03,402 | INFO    | SUCCESS: GRASIM.pdf
+2026-11-26 12:29:03,459 | INFO    | Downloading GRASIM FY_2023_24 (report 1)...
+2026-11-26 12:29:10,410 | INFO    | SUCCESS: GRASIM.pdf
+2026-11-26 12:29:10,466 | INFO    | Downloading GRASIM FY_2024_25 (report 1)...
+2026-11-26 12:29:14,807 | INFO    | SUCCESS: GRASIM.pdf
+2026-11-26 12:29:14,842 | INFO    | Downloading GRASIM FY_2025_26 (report 1)...
+2026-11-26 12:29:21,333 | INFO    | SUCCESS: GRASIM.pdf
+2026-11-26 12:29:23,374 | INFO    | ------------------------------------------------------------
+2026-11-26 12:29:23,375 | INFO    | Processing: HCLTECH
+2026-11-26 12:29:23,555 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:29:23,555 | INFO    | Downloading HCLTECH FY_2021_22 (report 1)...
+2026-11-26 12:29:27,174 | INFO    | SUCCESS: HCLTECH.pdf
+2026-11-26 12:29:27,191 | INFO    | Downloading HCLTECH FY_2022_23 (report 1)...
+2026-11-26 12:29:31,145 | INFO    | SUCCESS: HCLTECH.pdf
+2026-11-26 12:29:31,172 | INFO    | Downloading HCLTECH FY_2023_24 (report 1)...
+2026-11-26 12:29:42,908 | INFO    | SUCCESS: HCLTECH.pdf
+2026-11-26 12:29:42,962 | INFO    | Downloading HCLTECH FY_2024_25 (report 1)...
+2026-11-26 12:29:49,715 | INFO    | SUCCESS: HCLTECH.pdf
+2026-11-26 12:29:49,744 | INFO    | Downloading HCLTECH FY_2025_26 (report 1)...
+2026-11-26 12:29:54,422 | INFO    | SUCCESS: HCLTECH.pdf
+2026-11-26 12:29:56,490 | INFO    | ------------------------------------------------------------
+2026-11-26 12:29:56,491 | INFO    | Processing: HDFCBANK
+2026-11-26 12:29:56,720 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:29:56,721 | INFO    | Downloading HDFCBANK FY_2021_22 (report 1)...
+2026-11-26 12:30:00,346 | INFO    | SUCCESS: HDFCBANK.pdf
+2026-11-26 12:30:00,368 | INFO    | Downloading HDFCBANK FY_2022_23 (report 1)...
+2026-11-26 12:30:03,691 | INFO    | SUCCESS: HDFCBANK.pdf
+2026-11-26 12:30:03,716 | INFO    | Downloading HDFCBANK FY_2023_24 (report 1)...
+2026-11-26 12:30:10,077 | INFO    | SUCCESS: HDFCBANK.pdf
+2026-11-26 12:30:10,119 | INFO    | Downloading HDFCBANK FY_2024_25 (report 1)...
+2026-11-26 12:30:12,710 | INFO    | SUCCESS: HDFCBANK.pdf
+2026-11-26 12:30:12,732 | INFO    | Downloading HDFCBANK FY_2024_25 (report 2)...
+2026-11-26 12:30:16,410 | INFO    | SUCCESS: HDFCBANK_2.pdf
+2026-11-26 12:30:16,439 | INFO    | Downloading HDFCBANK FY_2025_26 (report 1)...
+2026-11-26 12:30:19,703 | INFO    | SUCCESS: HDFCBANK.pdf
+2026-11-26 12:30:21,742 | INFO    | ------------------------------------------------------------
+2026-11-26 12:30:21,742 | INFO    | Processing: HDFCLIFE
+2026-11-26 12:30:21,961 | INFO    | Reports listed by NSE (all years): 9
+2026-11-26 12:30:21,962 | INFO    | Downloading HDFCLIFE FY_2021_22 (report 1)...
+2026-11-26 12:30:24,636 | INFO    | SUCCESS: HDFCLIFE.pdf
+2026-11-26 12:30:24,652 | INFO    | Downloading HDFCLIFE FY_2022_23 (report 1)...
+2026-11-26 12:30:29,243 | INFO    | SUCCESS: HDFCLIFE.pdf
+2026-11-26 12:30:29,272 | INFO    | Downloading HDFCLIFE FY_2023_24 (report 1)...
+2026-11-26 12:30:33,190 | INFO    | SUCCESS: HDFCLIFE.pdf
+2026-11-26 12:30:33,215 | INFO    | Downloading HDFCLIFE FY_2024_25 (report 1)...
+2026-11-26 12:30:36,623 | INFO    | SUCCESS: HDFCLIFE.pdf
+2026-11-26 12:30:36,647 | INFO    | Downloading HDFCLIFE FY_2025_26 (report 1)...
+2026-11-26 12:30:39,221 | INFO    | SUCCESS: HDFCLIFE.pdf
+2026-11-26 12:30:41,257 | INFO    | ------------------------------------------------------------
+2026-11-26 12:30:41,258 | INFO    | Processing: HINDALCO
+2026-11-26 12:30:41,414 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:30:41,414 | INFO    | Downloading HINDALCO FY_2021_22 (report 1)...
+2026-11-26 12:30:43,123 | ERROR   | FAILED: HINDALCO FY_2021_22 -> BadZipFile: File is not a zip file
+2026-11-26 12:30:43,124 | INFO    | Downloading HINDALCO FY_2022_23 (report 1)...
+2026-11-26 12:30:47,644 | INFO    | SUCCESS: HINDALCO.pdf
+2026-11-26 12:30:47,686 | INFO    | Downloading HINDALCO FY_2023_24 (report 1)...
+2026-11-26 12:30:52,219 | INFO    | SUCCESS: HINDALCO.pdf
+2026-11-26 12:30:52,241 | INFO    | Downloading HINDALCO FY_2024_25 (report 1)...
+2026-11-26 12:30:57,110 | INFO    | SUCCESS: HINDALCO.pdf
+2026-11-26 12:30:57,140 | INFO    | Downloading HINDALCO FY_2025_26 (report 1)...
+2026-11-26 12:31:06,011 | INFO    | SUCCESS: HINDALCO.pdf
+2026-11-26 12:31:08,051 | INFO    | ------------------------------------------------------------
+2026-11-26 12:31:08,051 | INFO    | Processing: HINDUNILVR
+2026-11-26 12:31:08,266 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:31:08,266 | INFO    | Downloading HINDUNILVR FY_2021_22 (report 1)...
+2026-11-26 12:31:15,629 | INFO    | SUCCESS: HINDUNILVR.pdf
+2026-11-26 12:31:15,652 | INFO    | Downloading HINDUNILVR FY_2022_23 (report 1)...
+2026-11-26 12:31:19,440 | INFO    | SUCCESS: HINDUNILVR.pdf
+2026-11-26 12:31:19,472 | INFO    | Downloading HINDUNILVR FY_2023_24 (report 1)...
+2026-11-26 12:31:24,577 | INFO    | SUCCESS: HINDUNILVR.pdf
+2026-11-26 12:31:24,615 | INFO    | Downloading HINDUNILVR FY_2024_25 (report 1)...
+2026-11-26 12:31:32,599 | INFO    | SUCCESS: HINDUNILVR.pdf
+2026-11-26 12:31:32,651 | INFO    | Downloading HINDUNILVR FY_2025_26 (report 1)...
+2026-11-26 12:31:37,527 | INFO    | SUCCESS: HINDUNILVR.pdf
+2026-11-26 12:31:39,566 | INFO    | ------------------------------------------------------------
+2026-11-26 12:31:39,566 | INFO    | Processing: ICICIBANK
+2026-11-26 12:31:39,803 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:31:39,803 | INFO    | Downloading ICICIBANK FY_2021_22 (report 1)...
+2026-11-26 12:31:42,694 | INFO    | SUCCESS: ICICIBANK.pdf
+2026-11-26 12:31:42,720 | INFO    | Downloading ICICIBANK FY_2022_23 (report 1)...
+2026-11-26 12:31:47,115 | INFO    | SUCCESS: ICICIBANK.pdf
+2026-11-26 12:31:47,140 | INFO    | Downloading ICICIBANK FY_2023_24 (report 1)...
+2026-11-26 12:31:51,449 | INFO    | SUCCESS: ICICIBANK.pdf
+2026-11-26 12:31:51,478 | INFO    | Downloading ICICIBANK FY_2024_25 (report 1)...
+2026-11-26 12:31:57,755 | INFO    | SUCCESS: ICICIBANK.pdf
+2026-11-26 12:31:57,807 | INFO    | Downloading ICICIBANK FY_2025_26 (report 1)...
+2026-11-26 12:32:02,862 | INFO    | SUCCESS: ICICIBANK.pdf
+2026-11-26 12:32:04,909 | INFO    | ------------------------------------------------------------
+2026-11-26 12:32:04,909 | INFO    | Processing: ITC
+2026-11-26 12:32:05,196 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:32:05,196 | INFO    | Downloading ITC FY_2021_22 (report 1)...
+2026-11-26 12:32:07,576 | INFO    | SUCCESS: ITC.pdf
+2026-11-26 12:32:07,600 | INFO    | Downloading ITC FY_2022_23 (report 1)...
+2026-11-26 12:32:13,784 | INFO    | SUCCESS: ITC.pdf
+2026-11-26 12:32:13,815 | INFO    | Downloading ITC FY_2023_24 (report 1)...
+2026-11-26 12:32:18,594 | INFO    | SUCCESS: ITC.pdf
+2026-11-26 12:32:18,656 | INFO    | Downloading ITC FY_2024_25 (report 1)...
+2026-11-26 12:32:27,358 | INFO    | SUCCESS: ITC.pdf
+2026-11-26 12:32:27,409 | INFO    | Downloading ITC FY_2025_26 (report 1)...
+2026-11-26 12:32:31,739 | INFO    | SUCCESS: ITC.pdf
+2026-11-26 12:32:33,781 | INFO    | ------------------------------------------------------------
+2026-11-26 12:32:33,781 | INFO    | Processing: INFY
+2026-11-26 12:32:34,049 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:32:34,049 | INFO    | Downloading INFY FY_2021_22 (report 1)...
+2026-11-26 12:32:37,515 | INFO    | SUCCESS: INFY.pdf
+2026-11-26 12:32:37,542 | INFO    | Downloading INFY FY_2022_23 (report 1)...
+2026-11-26 12:32:42,385 | INFO    | SUCCESS: INFY.pdf
+2026-11-26 12:32:42,416 | INFO    | Downloading INFY FY_2023_24 (report 1)...
+2026-11-26 12:32:45,871 | INFO    | SUCCESS: INFY.pdf
+2026-11-26 12:32:45,897 | INFO    | Downloading INFY FY_2024_25 (report 1)...
+2026-11-26 12:32:48,529 | INFO    | SUCCESS: INFY.pdf
+2026-11-26 12:32:48,547 | INFO    | Downloading INFY FY_2025_26 (report 1)...
+2026-11-26 12:32:51,209 | INFO    | SUCCESS: INFY.pdf
+2026-11-26 12:32:51,223 | INFO    | Downloading INFY FY_2025_26 (report 2)...
+2026-11-26 12:32:54,870 | INFO    | SUCCESS: INFY_2.pdf
+2026-11-26 12:32:56,899 | INFO    | ------------------------------------------------------------
+2026-11-26 12:32:56,899 | INFO    | Processing: INDIGO
+2026-11-26 12:32:57,117 | INFO    | Reports listed by NSE (all years): 11
+2026-11-26 12:32:57,117 | INFO    | Downloading INDIGO FY_2021_22 (report 1)...
+2026-11-26 12:32:59,283 | INFO    | SUCCESS: INDIGO.pdf
+2026-11-26 12:32:59,292 | INFO    | Downloading INDIGO FY_2022_23 (report 1)...
+2026-11-26 12:33:01,611 | INFO    | SUCCESS: INDIGO.pdf
+2026-11-26 12:33:01,631 | INFO    | Downloading INDIGO FY_2023_24 (report 1)...
+2026-11-26 12:33:05,012 | INFO    | SUCCESS: INDIGO.pdf
+2026-11-26 12:33:05,038 | INFO    | Downloading INDIGO FY_2024_25 (report 1)...
+2026-11-26 12:33:09,726 | INFO    | SUCCESS: INDIGO.pdf
+2026-11-26 12:33:09,764 | INFO    | Downloading INDIGO FY_2025_26 (report 1)...
+2026-11-26 12:33:14,405 | INFO    | SUCCESS: INDIGO.pdf
+2026-11-26 12:33:16,445 | INFO    | ------------------------------------------------------------
+2026-11-26 12:33:16,445 | INFO    | Processing: JSWSTEEL
+2026-11-26 12:33:16,784 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:33:16,785 | INFO    | Downloading JSWSTEEL FY_2021_22 (report 1)...
+2026-11-26 12:33:19,170 | INFO    | SUCCESS: JSWSTEEL.pdf
+2026-11-26 12:33:19,188 | INFO    | Downloading JSWSTEEL FY_2022_23 (report 1)...
+2026-11-26 12:33:22,290 | ERROR   | FAILED: JSWSTEEL FY_2022_23 -> BadZipFile: File is not a zip file
+2026-11-26 12:33:22,290 | INFO    | Downloading JSWSTEEL FY_2023_24 (report 1)...
+2026-11-26 12:33:28,230 | INFO    | SUCCESS: JSWSTEEL.pdf
+2026-11-26 12:33:28,269 | INFO    | Downloading JSWSTEEL FY_2024_25 (report 1)...
+2026-11-26 12:33:32,202 | INFO    | SUCCESS: JSWSTEEL.pdf
+2026-11-26 12:33:32,240 | INFO    | Downloading JSWSTEEL FY_2025_26 (report 1)...
+2026-11-26 12:33:37,702 | INFO    | SUCCESS: JSWSTEEL.pdf
+2026-11-26 12:33:39,764 | INFO    | ------------------------------------------------------------
+2026-11-26 12:33:39,764 | INFO    | Processing: JIOFIN
+2026-11-26 12:33:39,964 | INFO    | Reports listed by NSE (all years): 3
+2026-11-26 12:33:39,964 | WARNING | NOT FOUND: JIOFIN - FY_2021_22
+2026-11-26 12:33:39,964 | WARNING | NOT FOUND: JIOFIN - FY_2022_23
+2026-11-26 12:33:39,964 | INFO    | Downloading JIOFIN FY_2023_24 (report 1)...
+2026-11-26 12:33:42,996 | INFO    | SUCCESS: JIOFIN.pdf
+2026-11-26 12:33:43,027 | INFO    | Downloading JIOFIN FY_2024_25 (report 1)...
+2026-11-26 12:33:55,184 | INFO    | SUCCESS: JIOFIN.pdf
+2026-11-26 12:33:55,257 | INFO    | Downloading JIOFIN FY_2025_26 (report 1)...
+2026-11-26 12:33:58,394 | INFO    | SUCCESS: JIOFIN.pdf
+2026-11-26 12:34:00,413 | INFO    | ------------------------------------------------------------
+2026-11-26 12:34:00,413 | INFO    | Processing: KOTAKBANK
+2026-11-26 12:34:00,686 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:34:00,687 | INFO    | Downloading KOTAKBANK FY_2021_22 (report 1)...
+2026-11-26 12:34:06,345 | INFO    | SUCCESS: KOTAKBANK.pdf
+2026-11-26 12:34:06,372 | INFO    | Downloading KOTAKBANK FY_2022_23 (report 1)...
+2026-11-26 12:34:11,365 | INFO    | SUCCESS: KOTAKBANK.pdf
+2026-11-26 12:34:11,399 | INFO    | Downloading KOTAKBANK FY_2023_24 (report 1)...
+2026-11-26 12:34:16,725 | INFO    | SUCCESS: KOTAKBANK.pdf
+2026-11-26 12:34:16,763 | INFO    | Downloading KOTAKBANK FY_2024_25 (report 1)...
+2026-11-26 12:34:22,215 | INFO    | SUCCESS: KOTAKBANK.pdf
+2026-11-26 12:34:22,246 | INFO    | Downloading KOTAKBANK FY_2025_26 (report 1)...
+2026-11-26 12:34:25,312 | INFO    | SUCCESS: KOTAKBANK.pdf
+2026-11-26 12:34:27,346 | INFO    | ------------------------------------------------------------
+2026-11-26 12:34:27,346 | INFO    | Processing: LT
+2026-11-26 12:34:28,130 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:34:28,130 | INFO    | Downloading LT FY_2021_22 (report 1)...
+2026-11-26 12:34:28,206 | WARNING | UNAVAILABLE ON NSE (HTTP 404): LT FY_2021_22
+2026-11-26 12:34:28,206 | INFO    | Downloading LT FY_2022_23 (report 1)...
+2026-11-26 12:34:33,223 | INFO    | SUCCESS: LT.pdf
+2026-11-26 12:34:33,257 | INFO    | Downloading LT FY_2023_24 (report 1)...
+2026-11-26 12:34:39,630 | INFO    | SUCCESS: LT.pdf
+2026-11-26 12:34:39,666 | INFO    | Downloading LT FY_2024_25 (report 1)...
+2026-11-26 12:35:30,616 | INFO    | SUCCESS: LT.pdf
+2026-11-26 12:35:30,987 | INFO    | Downloading LT FY_2025_26 (report 1)...
+2026-11-26 12:35:40,351 | INFO    | SUCCESS: LT.pdf
+2026-11-26 12:35:42,413 | INFO    | ------------------------------------------------------------
+2026-11-26 12:35:42,414 | INFO    | Processing: M&M
+2026-11-26 12:35:42,621 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:35:42,621 | INFO    | Downloading M&M FY_2021_22 (report 1)...
+2026-11-26 12:35:46,051 | INFO    | SUCCESS: M_M.pdf
+2026-11-26 12:35:46,068 | INFO    | Downloading M&M FY_2022_23 (report 1)...
+2026-11-26 12:35:52,452 | INFO    | SUCCESS: M_M.pdf
+2026-11-26 12:35:52,492 | INFO    | Downloading M&M FY_2023_24 (report 1)...
+2026-11-26 12:35:58,094 | INFO    | SUCCESS: M_M.pdf
+2026-11-26 12:35:58,136 | INFO    | Downloading M&M FY_2024_25 (report 1)...
+2026-11-26 12:36:05,298 | INFO    | SUCCESS: M_M.pdf
+2026-11-26 12:36:05,330 | INFO    | Downloading M&M FY_2025_26 (report 1)...
+2026-11-26 12:36:12,076 | INFO    | SUCCESS: M_M.pdf
+2026-11-26 12:36:14,124 | INFO    | ------------------------------------------------------------
+2026-11-26 12:36:14,124 | INFO    | Processing: MARUTI
+2026-11-26 12:36:14,413 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:36:14,413 | INFO    | Downloading MARUTI FY_2021_22 (report 1)...
+2026-11-26 12:36:22,434 | INFO    | SUCCESS: MARUTI.pdf
+2026-11-26 12:36:22,476 | INFO    | Downloading MARUTI FY_2022_23 (report 1)...
+2026-11-26 12:36:29,762 | INFO    | SUCCESS: MARUTI.pdf
+2026-11-26 12:36:29,795 | INFO    | Downloading MARUTI FY_2023_24 (report 1)...
+2026-11-26 12:36:35,829 | INFO    | SUCCESS: MARUTI.pdf
+2026-11-26 12:36:35,883 | INFO    | Downloading MARUTI FY_2024_25 (report 1)...
+2026-11-26 12:36:48,673 | INFO    | SUCCESS: MARUTI.pdf
+2026-11-26 12:36:48,742 | INFO    | Downloading MARUTI FY_2025_26 (report 1)...
+2026-11-26 12:36:56,918 | INFO    | SUCCESS: MARUTI.pdf
+2026-11-26 12:36:58,977 | INFO    | ------------------------------------------------------------
+2026-11-26 12:36:58,977 | INFO    | Processing: MAXHEALTH
+2026-11-26 12:36:59,162 | INFO    | Reports listed by NSE (all years): 6
+2026-11-26 12:36:59,162 | INFO    | Downloading MAXHEALTH FY_2021_22 (report 1)...
+2026-11-26 12:37:03,723 | INFO    | SUCCESS: MAXHEALTH.pdf
+2026-11-26 12:37:03,758 | INFO    | Downloading MAXHEALTH FY_2022_23 (report 1)...
+2026-11-26 12:37:06,823 | ERROR   | FAILED: MAXHEALTH FY_2022_23 -> BadZipFile: File is not a zip file
+2026-11-26 12:37:06,823 | INFO    | Downloading MAXHEALTH FY_2023_24 (report 1)...
+2026-11-26 12:37:12,880 | INFO    | SUCCESS: MAXHEALTH.pdf
+2026-11-26 12:37:12,900 | INFO    | Downloading MAXHEALTH FY_2024_25 (report 1)...
+2026-11-26 12:37:14,536 | INFO    | SUCCESS: MAXHEALTH.pdf
+2026-11-26 12:37:14,548 | INFO    | Downloading MAXHEALTH FY_2025_26 (report 1)...
+2026-11-26 12:37:22,541 | INFO    | SUCCESS: MAXHEALTH.pdf
+2026-11-26 12:37:24,574 | INFO    | ------------------------------------------------------------
+2026-11-26 12:37:24,575 | INFO    | Processing: NTPC
+2026-11-26 12:37:24,763 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:37:24,764 | INFO    | Downloading NTPC FY_2021_22 (report 1)...
+2026-11-26 12:37:33,168 | INFO    | SUCCESS: NTPC.pdf
+2026-11-26 12:37:33,205 | INFO    | Downloading NTPC FY_2022_23 (report 1)...
+2026-11-26 12:37:37,804 | INFO    | SUCCESS: NTPC.pdf
+2026-11-26 12:37:37,855 | INFO    | Downloading NTPC FY_2023_24 (report 1)...
+2026-11-26 12:37:46,537 | INFO    | SUCCESS: NTPC.pdf
+2026-11-26 12:37:46,584 | INFO    | Downloading NTPC FY_2024_25 (report 1)...
+2026-11-26 12:37:53,842 | INFO    | SUCCESS: NTPC.pdf
+2026-11-26 12:37:53,879 | INFO    | Downloading NTPC FY_2025_26 (report 1)...
+2026-11-26 12:37:59,387 | INFO    | SUCCESS: NTPC.pdf
+2026-11-26 12:38:01,420 | INFO    | ------------------------------------------------------------
+2026-11-26 12:38:01,421 | INFO    | Processing: NESTLEIND
+2026-11-26 12:38:01,635 | INFO    | Reports listed by NSE (all years): 3
+2026-11-26 12:38:01,635 | WARNING | NOT FOUND: NESTLEIND - FY_2021_22
+2026-11-26 12:38:01,635 | WARNING | NOT FOUND: NESTLEIND - FY_2022_23
+2026-11-26 12:38:01,636 | INFO    | Downloading NESTLEIND FY_2023_24 (report 1)...
+2026-11-26 12:38:05,671 | INFO    | SUCCESS: NESTLEIND.pdf
+2026-11-26 12:38:05,693 | INFO    | Downloading NESTLEIND FY_2024_25 (report 1)...
+2026-11-26 12:38:11,395 | INFO    | SUCCESS: NESTLEIND.pdf
+2026-11-26 12:38:11,450 | INFO    | Downloading NESTLEIND FY_2025_26 (report 1)...
+2026-11-26 12:38:12,926 | INFO    | SUCCESS: NESTLEIND.pdf
+2026-11-26 12:38:14,943 | INFO    | ------------------------------------------------------------
+2026-11-26 12:38:14,943 | INFO    | Processing: ONGC
+2026-11-26 12:38:15,282 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:38:15,283 | INFO    | Downloading ONGC FY_2021_22 (report 1)...
+2026-11-26 12:38:21,809 | INFO    | SUCCESS: ONGC.pdf
+2026-11-26 12:38:21,848 | INFO    | Downloading ONGC FY_2022_23 (report 1)...
+2026-11-26 12:38:21,932 | WARNING | UNAVAILABLE ON NSE (HTTP 404): ONGC FY_2022_23
+2026-11-26 12:38:21,933 | INFO    | Downloading ONGC FY_2023_24 (report 1)...
+2026-11-26 12:38:31,526 | INFO    | SUCCESS: ONGC.pdf
+2026-11-26 12:38:31,564 | INFO    | Downloading ONGC FY_2024_25 (report 1)...
+2026-11-26 12:38:34,579 | INFO    | SUCCESS: ONGC.pdf
+2026-11-26 12:38:34,598 | INFO    | Downloading ONGC FY_2025_26 (report 1)...
+2026-11-26 12:38:39,472 | INFO    | SUCCESS: ONGC.pdf
+2026-11-26 12:38:41,521 | INFO    | ------------------------------------------------------------
+2026-11-26 12:38:41,522 | INFO    | Processing: POWERGRID
+2026-11-26 12:38:41,733 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:38:41,733 | INFO    | Downloading POWERGRID FY_2021_22 (report 1)...
+2026-11-26 12:38:52,539 | INFO    | SUCCESS: POWERGRID.pdf
+2026-11-26 12:38:52,602 | INFO    | Downloading POWERGRID FY_2022_23 (report 1)...
+2026-11-26 12:38:59,021 | INFO    | SUCCESS: POWERGRID.pdf
+2026-11-26 12:38:59,042 | INFO    | Downloading POWERGRID FY_2023_24 (report 1)...
+2026-11-26 12:39:07,416 | INFO    | SUCCESS: POWERGRID.pdf
+2026-11-26 12:39:07,461 | INFO    | Downloading POWERGRID FY_2024_25 (report 1)...
+2026-11-26 12:39:23,753 | INFO    | SUCCESS: POWERGRID.pdf
+2026-11-26 12:39:23,834 | INFO    | Downloading POWERGRID FY_2025_26 (report 1)...
+2026-11-26 12:39:34,722 | INFO    | SUCCESS: POWERGRID.pdf
+2026-11-26 12:39:36,798 | INFO    | ------------------------------------------------------------
+2026-11-26 12:39:36,798 | INFO    | Processing: RELIANCE
+2026-11-26 12:39:37,020 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:39:37,025 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:39:37,073 | INFO    | Downloading RELIANCE FY_2022_23 (report 1)...
+2026-11-26 12:39:37,187 | WARNING | UNAVAILABLE ON NSE (HTTP 404): RELIANCE FY_2022_23
+2026-11-26 12:39:37,189 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:39:37,219 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:39:37,239 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:39:39,278 | INFO    | ------------------------------------------------------------
+2026-11-26 12:39:39,278 | INFO    | Processing: SBILIFE
+2026-11-26 12:39:39,382 | INFO    | Reports listed by NSE (all years): 9
+2026-11-26 12:39:39,382 | INFO    | Downloading SBILIFE FY_2021_22 (report 1)...
+2026-11-26 12:39:43,811 | INFO    | SUCCESS: SBILIFE.pdf
+2026-11-26 12:39:43,831 | INFO    | Downloading SBILIFE FY_2022_23 (report 1)...
+2026-11-26 12:39:50,016 | INFO    | SUCCESS: SBILIFE.pdf
+2026-11-26 12:39:50,048 | INFO    | Downloading SBILIFE FY_2023_24 (report 1)...
+2026-11-26 12:39:54,975 | INFO    | SUCCESS: SBILIFE.pdf
+2026-11-26 12:39:54,999 | INFO    | Downloading SBILIFE FY_2024_25 (report 1)...
+2026-11-26 12:39:59,345 | INFO    | SUCCESS: SBILIFE.pdf
+2026-11-26 12:39:59,370 | INFO    | Downloading SBILIFE FY_2025_26 (report 1)...
+2026-11-26 12:40:05,544 | INFO    | SUCCESS: SBILIFE.pdf
+2026-11-26 12:40:07,584 | INFO    | ------------------------------------------------------------
+2026-11-26 12:40:07,585 | INFO    | Processing: SHRIRAMFIN
+2026-11-26 12:40:07,806 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:40:07,807 | INFO    | Downloading SHRIRAMFIN FY_2021_22 (report 1)...
+2026-11-26 12:40:10,230 | INFO    | SUCCESS: SHRIRAMFIN.pdf
+2026-11-26 12:40:10,243 | INFO    | Downloading SHRIRAMFIN FY_2022_23 (report 1)...
+2026-11-26 12:40:14,575 | INFO    | SUCCESS: SHRIRAMFIN.pdf
+2026-11-26 12:40:14,590 | INFO    | Downloading SHRIRAMFIN FY_2023_24 (report 1)...
+2026-11-26 12:40:16,645 | INFO    | SUCCESS: SHRIRAMFIN.pdf
+2026-11-26 12:40:16,660 | INFO    | Downloading SHRIRAMFIN FY_2024_25 (report 1)...
+2026-11-26 12:40:21,825 | INFO    | SUCCESS: SHRIRAMFIN.pdf
+2026-11-26 12:40:21,857 | INFO    | Downloading SHRIRAMFIN FY_2025_26 (report 1)...
+2026-11-26 12:40:27,946 | INFO    | SUCCESS: SHRIRAMFIN.pdf
+2026-11-26 12:40:29,993 | INFO    | ------------------------------------------------------------
+2026-11-26 12:40:29,994 | INFO    | Processing: SBIN
+2026-11-26 12:40:30,200 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:40:30,201 | INFO    | Downloading SBIN FY_2021_22 (report 1)...
+2026-11-26 12:40:36,975 | INFO    | SUCCESS: SBIN.pdf
+2026-11-26 12:40:37,004 | INFO    | Downloading SBIN FY_2022_23 (report 1)...
+2026-11-26 12:40:42,226 | INFO    | SUCCESS: SBIN.pdf
+2026-11-26 12:40:42,253 | INFO    | Downloading SBIN FY_2023_24 (report 1)...
+2026-11-26 12:40:50,114 | INFO    | SUCCESS: SBIN.pdf
+2026-11-26 12:40:50,144 | INFO    | Downloading SBIN FY_2024_25 (report 1)...
+2026-11-26 12:40:54,094 | INFO    | SUCCESS: SBIN.pdf
+2026-11-26 12:40:54,130 | INFO    | Downloading SBIN FY_2025_26 (report 1)...
+2026-11-26 12:41:01,817 | INFO    | SUCCESS: SBIN.pdf
+2026-11-26 12:41:03,861 | INFO    | ------------------------------------------------------------
+2026-11-26 12:41:03,861 | INFO    | Processing: SUNPHARMA
+2026-11-26 12:41:04,101 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:41:04,102 | INFO    | Downloading SUNPHARMA FY_2021_22 (report 1)...
+2026-11-26 12:41:09,093 | ERROR   | FAILED: SUNPHARMA FY_2021_22 -> BadZipFile: File is not a zip file
+2026-11-26 12:41:09,094 | INFO    | Downloading SUNPHARMA FY_2022_23 (report 1)...
+2026-11-26 12:41:12,780 | ERROR   | FAILED: SUNPHARMA FY_2022_23 -> BadZipFile: File is not a zip file
+2026-11-26 12:41:12,780 | INFO    | Downloading SUNPHARMA FY_2023_24 (report 1)...
+2026-11-26 12:41:18,110 | INFO    | SUCCESS: SUNPHARMA.pdf
+2026-11-26 12:41:18,136 | INFO    | Downloading SUNPHARMA FY_2024_25 (report 1)...
+2026-11-26 12:41:24,504 | INFO    | SUCCESS: SUNPHARMA.pdf
+2026-11-26 12:41:24,542 | INFO    | Downloading SUNPHARMA FY_2025_26 (report 1)...
+2026-11-26 12:41:37,600 | INFO    | SUCCESS: SUNPHARMA.pdf
+2026-11-26 12:41:39,653 | INFO    | ------------------------------------------------------------
+2026-11-26 12:41:39,653 | INFO    | Processing: TCS
+2026-11-26 12:41:40,033 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:41:40,033 | INFO    | Downloading TCS FY_2021_22 (report 1)...
+2026-11-26 12:41:47,005 | INFO    | SUCCESS: TCS.pdf
+2026-11-26 12:41:47,030 | INFO    | Downloading TCS FY_2022_23 (report 1)...
+2026-11-26 12:41:51,142 | INFO    | SUCCESS: TCS.pdf
+2026-11-26 12:41:51,172 | INFO    | Downloading TCS FY_2023_24 (report 1)...
+2026-11-26 12:41:57,514 | INFO    | SUCCESS: TCS.pdf
+2026-11-26 12:41:57,543 | INFO    | Downloading TCS FY_2024_25 (report 1)...
+2026-11-26 12:42:05,173 | INFO    | SUCCESS: TCS.pdf
+2026-11-26 12:42:05,225 | INFO    | Downloading TCS FY_2025_26 (report 1)...
+2026-11-26 12:42:13,656 | INFO    | SUCCESS: TCS.pdf
+2026-11-26 12:42:15,706 | INFO    | ------------------------------------------------------------
+2026-11-26 12:42:15,707 | INFO    | Processing: TATACONSUM
+2026-11-26 12:42:15,893 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:42:15,893 | INFO    | Downloading TATACONSUM FY_2021_22 (report 1)...
+2026-11-26 12:42:23,479 | INFO    | SUCCESS: TATACONSUM.pdf
+2026-11-26 12:42:23,519 | INFO    | Downloading TATACONSUM FY_2022_23 (report 1)...
+2026-11-26 12:42:30,171 | INFO    | SUCCESS: TATACONSUM.pdf
+2026-11-26 12:42:30,199 | INFO    | Downloading TATACONSUM FY_2023_24 (report 1)...
+2026-11-26 12:42:39,792 | INFO    | SUCCESS: TATACONSUM.pdf
+2026-11-26 12:42:39,834 | INFO    | Downloading TATACONSUM FY_2024_25 (report 1)...
+2026-11-26 12:42:50,503 | INFO    | SUCCESS: TATACONSUM.pdf
+2026-11-26 12:42:50,541 | INFO    | Downloading TATACONSUM FY_2025_26 (report 1)...
+2026-11-26 12:43:00,755 | INFO    | SUCCESS: TATACONSUM.pdf
+2026-11-26 12:43:02,801 | INFO    | ------------------------------------------------------------
+2026-11-26 12:43:02,802 | INFO    | Processing: TMPV
+2026-11-26 12:43:03,051 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:43:03,051 | INFO    | Downloading TMPV FY_2021_22 (report 1)...
+2026-11-26 12:43:07,248 | INFO    | SUCCESS: TMPV.pdf
+2026-11-26 12:43:07,277 | INFO    | Downloading TMPV FY_2022_23 (report 1)...
+2026-11-26 12:43:13,452 | INFO    | SUCCESS: TMPV.pdf
+2026-11-26 12:43:13,478 | INFO    | Downloading TMPV FY_2023_24 (report 1)...
+2026-11-26 12:43:19,259 | INFO    | SUCCESS: TMPV.pdf
+2026-11-26 12:43:19,308 | INFO    | Downloading TMPV FY_2024_25 (report 1)...
+2026-11-26 12:43:29,371 | INFO    | SUCCESS: TMPV.pdf
+2026-11-26 12:43:29,442 | INFO    | Downloading TMPV FY_2025_26 (report 1)...
+2026-11-26 12:43:38,352 | INFO    | SUCCESS: TMPV.pdf
+2026-11-26 12:43:40,403 | INFO    | ------------------------------------------------------------
+2026-11-26 12:43:40,403 | INFO    | Processing: TATASTEEL
+2026-11-26 12:43:40,853 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:43:40,854 | INFO    | Downloading TATASTEEL FY_2021_22 (report 1)...
+2026-11-26 12:43:49,312 | INFO    | SUCCESS: TATASTEEL.pdf
+2026-11-26 12:43:49,355 | INFO    | Downloading TATASTEEL FY_2022_23 (report 1)...
+2026-11-26 12:43:56,186 | INFO    | SUCCESS: TATASTEEL.pdf
+2026-11-26 12:43:56,222 | INFO    | Downloading TATASTEEL FY_2023_24 (report 1)...
+2026-11-26 12:44:03,830 | INFO    | SUCCESS: TATASTEEL.pdf
+2026-11-26 12:44:03,874 | INFO    | Downloading TATASTEEL FY_2024_25 (report 1)...
+2026-11-26 12:44:08,472 | INFO    | SUCCESS: TATASTEEL.pdf
+2026-11-26 12:44:08,490 | INFO    | Downloading TATASTEEL FY_2025_26 (report 1)...
+2026-11-26 12:44:17,303 | INFO    | SUCCESS: TATASTEEL.pdf
+2026-11-26 12:44:19,357 | INFO    | ------------------------------------------------------------
+2026-11-26 12:44:19,357 | INFO    | Processing: TECHM
+2026-11-26 12:44:19,569 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:44:19,570 | INFO    | Downloading TECHM FY_2021_22 (report 1)...
+2026-11-26 12:44:24,323 | INFO    | SUCCESS: TECHM.pdf
+2026-11-26 12:44:24,355 | INFO    | Downloading TECHM FY_2022_23 (report 1)...
+2026-11-26 12:44:30,733 | INFO    | SUCCESS: TECHM.pdf
+2026-11-26 12:44:30,763 | INFO    | Downloading TECHM FY_2023_24 (report 1)...
+2026-11-26 12:44:37,557 | INFO    | SUCCESS: TECHM.pdf
+2026-11-26 12:44:37,597 | INFO    | Downloading TECHM FY_2024_25 (report 1)...
+2026-11-26 12:44:45,271 | INFO    | SUCCESS: TECHM.pdf
+2026-11-26 12:44:45,298 | INFO    | Downloading TECHM FY_2025_26 (report 1)...
+2026-11-26 12:44:52,868 | INFO    | SUCCESS: TECHM.pdf
+2026-11-26 12:44:54,916 | INFO    | ------------------------------------------------------------
+2026-11-26 12:44:54,916 | INFO    | Processing: TITAN
+2026-11-26 12:44:55,257 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:44:55,257 | INFO    | Downloading TITAN FY_2021_22 (report 1)...
+2026-11-26 12:45:01,255 | INFO    | SUCCESS: TITAN.pdf
+2026-11-26 12:45:01,275 | INFO    | Downloading TITAN FY_2022_23 (report 1)...
+2026-11-26 12:45:07,839 | INFO    | SUCCESS: TITAN.pdf
+2026-11-26 12:45:07,859 | INFO    | Downloading TITAN FY_2023_24 (report 1)...
+2026-11-26 12:45:14,693 | INFO    | SUCCESS: TITAN.pdf
+2026-11-26 12:45:14,740 | INFO    | Downloading TITAN FY_2024_25 (report 1)...
+2026-11-26 12:45:16,605 | INFO    | SUCCESS: TITAN.pdf
+2026-11-26 12:45:16,615 | INFO    | Downloading TITAN FY_2025_26 (report 1)...
+2026-11-26 12:45:23,120 | INFO    | SUCCESS: TITAN.pdf
+2026-11-26 12:45:25,164 | INFO    | ------------------------------------------------------------
+2026-11-26 12:45:25,164 | INFO    | Processing: TRENT
+2026-11-26 12:45:25,728 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:45:25,729 | INFO    | Downloading TRENT FY_2021_22 (report 1)...
+2026-11-26 12:45:28,626 | INFO    | SUCCESS: TRENT.pdf
+2026-11-26 12:45:28,640 | INFO    | Downloading TRENT FY_2022_23 (report 1)...
+2026-11-26 12:45:32,656 | INFO    | SUCCESS: TRENT.pdf
+2026-11-26 12:45:32,687 | INFO    | Downloading TRENT FY_2023_24 (report 1)...
+2026-11-26 12:45:38,999 | INFO    | SUCCESS: TRENT.pdf
+2026-11-26 12:45:39,013 | INFO    | Downloading TRENT FY_2024_25 (report 1)...
+2026-11-26 12:45:43,245 | INFO    | SUCCESS: TRENT.pdf
+2026-11-26 12:45:43,256 | INFO    | Downloading TRENT FY_2025_26 (report 1)...
+2026-11-26 12:45:47,417 | INFO    | SUCCESS: TRENT.pdf
+2026-11-26 12:45:49,461 | INFO    | ------------------------------------------------------------
+2026-11-26 12:45:49,462 | INFO    | Processing: ULTRACEMCO
+2026-11-26 12:45:51,409 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:45:51,410 | INFO    | Downloading ULTRACEMCO FY_2021_22 (report 1)...
+2026-11-26 12:45:55,034 | INFO    | SUCCESS: ULTRACEMCO.pdf
+2026-11-26 12:45:55,057 | INFO    | Downloading ULTRACEMCO FY_2022_23 (report 1)...
+2026-11-26 12:45:58,939 | INFO    | SUCCESS: ULTRACEMCO.pdf
+2026-11-26 12:45:58,985 | INFO    | Downloading ULTRACEMCO FY_2023_24 (report 1)...
+2026-11-26 12:46:04,847 | INFO    | SUCCESS: ULTRACEMCO.pdf
+2026-11-26 12:46:04,900 | INFO    | Downloading ULTRACEMCO FY_2024_25 (report 1)...
+2026-11-26 12:46:13,317 | INFO    | SUCCESS: ULTRACEMCO.pdf
+2026-11-26 12:46:13,348 | INFO    | Downloading ULTRACEMCO FY_2025_26 (report 1)...
+2026-11-26 12:46:20,637 | INFO    | SUCCESS: ULTRACEMCO.pdf
+2026-11-26 12:46:22,695 | INFO    | ============================================================
+2026-11-26 12:46:22,696 | INFO    | RUN SUMMARY
+2026-11-26 12:46:22,696 | INFO    | ============================================================
+2026-11-26 12:46:22,698 | INFO    | DOWNLOADED:          229
+2026-11-26 12:46:22,698 | INFO    | ALREADY_DOWNLOADED:  4
+2026-11-26 12:46:22,698 | INFO    | NOT_FOUND:           5
+2026-11-26 12:46:22,699 | INFO    | UNAVAILABLE_ON_NSE:  3
+2026-11-26 12:46:22,699 | INFO    | FAILED:              12
+2026-11-26 12:46:22,699 | INFO    | Log rows in total: 253 | duplicate keys: 0
+2026-11-26 12:46:22,699 | INFO    | Download log: C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_log.csv
+2026-11-26 12:46:22,700 | INFO    | Run log:      C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_run.log
+2026-11-26 12:46:22,700 | INFO    | PROCESS COMPLETED
+2026-11-26 12:51:20,054 | INFO    | ============================================================
+2026-11-26 12:51:20,054 | INFO    | NIFTY 50 ANNUAL REPORT DOWNLOADER
+2026-11-26 12:51:20,055 | INFO    | ============================================================
+2026-11-26 12:51:20,055 | INFO    | TEST_MODE = False
+2026-11-26 12:51:20,073 | INFO    | Companies to process: 50
+2026-11-26 12:51:20,073 | INFO    | Financial years: 5
+2026-11-26 12:51:20,074 | INFO    | Free disk space: 236.2 GB
+2026-11-26 12:51:21,091 | INFO    | ------------------------------------------------------------
+2026-11-26 12:51:21,092 | INFO    | Processing: ADANIENT
+2026-11-26 12:51:21,210 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:51:21,213 | INFO    | SKIPPED (already downloaded): ADANIENT.pdf
+2026-11-26 12:51:21,256 | INFO    | SKIPPED (already downloaded): ADANIENT.pdf
+2026-11-26 12:51:21,280 | INFO    | SKIPPED (already downloaded): ADANIENT.pdf
+2026-11-26 12:51:21,326 | INFO    | SKIPPED (already downloaded): ADANIENT.pdf
+2026-11-26 12:51:21,376 | INFO    | SKIPPED (already downloaded): ADANIENT.pdf
+2026-11-26 12:51:23,439 | INFO    | ------------------------------------------------------------
+2026-11-26 12:51:23,439 | INFO    | Processing: ADANIPORTS
+2026-11-26 12:51:23,664 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:51:23,664 | INFO    | Downloading ADANIPORTS FY_2021_22 (report 1)...
+2026-11-26 12:51:27,991 | INFO    | SUCCESS: ADANIPORTS.pdf
+2026-11-26 12:51:28,019 | INFO    | Downloading ADANIPORTS FY_2022_23 (report 1)...
+2026-11-26 12:51:38,678 | INFO    | SUCCESS: ADANIPORTS.pdf
+2026-11-26 12:51:38,716 | INFO    | SKIPPED (already downloaded): ADANIPORTS.pdf
+2026-11-26 12:51:38,776 | INFO    | SKIPPED (already downloaded): ADANIPORTS.pdf
+2026-11-26 12:51:38,809 | INFO    | SKIPPED (already downloaded): ADANIPORTS.pdf
+2026-11-26 12:51:40,885 | INFO    | ------------------------------------------------------------
+2026-11-26 12:51:40,885 | INFO    | Processing: APOLLOHOSP
+2026-11-26 12:51:41,098 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:51:41,101 | INFO    | SKIPPED (already downloaded): APOLLOHOSP.pdf
+2026-11-26 12:51:41,147 | INFO    | Downloading APOLLOHOSP FY_2022_23 (report 1)...
+2026-11-26 12:51:45,063 | INFO    | SUCCESS: APOLLOHOSP.pdf
+2026-11-26 12:51:45,086 | INFO    | SKIPPED (already downloaded): APOLLOHOSP.pdf
+2026-11-26 12:51:45,162 | INFO    | SKIPPED (already downloaded): APOLLOHOSP.pdf
+2026-11-26 12:51:45,191 | INFO    | SKIPPED (already downloaded): APOLLOHOSP.pdf
+2026-11-26 12:51:45,243 | WARNING | APOLLOHOSP FY_2025_26: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:51:45,243 | INFO    | SKIPPED (already downloaded): APOLLOHOSP_2.pdf
+2026-11-26 12:51:47,275 | INFO    | ------------------------------------------------------------
+2026-11-26 12:51:47,276 | INFO    | Processing: ASIANPAINT
+2026-11-26 12:51:47,448 | INFO    | Reports listed by NSE (all years): 19
+2026-11-26 12:51:47,450 | INFO    | SKIPPED (already downloaded): ASIANPAINT.pdf
+2026-11-26 12:51:47,479 | INFO    | SKIPPED (already downloaded): ASIANPAINT.pdf
+2026-11-26 12:51:47,514 | INFO    | SKIPPED (already downloaded): ASIANPAINT.pdf
+2026-11-26 12:51:47,589 | INFO    | SKIPPED (already downloaded): ASIANPAINT.pdf
+2026-11-26 12:51:47,649 | INFO    | SKIPPED (already downloaded): ASIANPAINT.pdf
+2026-11-26 12:51:49,695 | INFO    | ------------------------------------------------------------
+2026-11-26 12:51:49,696 | INFO    | Processing: AXISBANK
+2026-11-26 12:51:49,806 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:51:49,809 | INFO    | SKIPPED (already downloaded): AXISBANK.pdf
+2026-11-26 12:51:49,924 | INFO    | SKIPPED (already downloaded): AXISBANK.pdf
+2026-11-26 12:51:49,945 | INFO    | SKIPPED (already downloaded): AXISBANK.pdf
+2026-11-26 12:51:49,972 | INFO    | SKIPPED (already downloaded): AXISBANK.pdf
+2026-11-26 12:51:49,999 | INFO    | SKIPPED (already downloaded): AXISBANK.pdf
+2026-11-26 12:51:52,047 | INFO    | ------------------------------------------------------------
+2026-11-26 12:51:52,047 | INFO    | Processing: BSE
+2026-11-26 12:51:52,167 | INFO    | Reports listed by NSE (all years): 10
+2026-11-26 12:51:52,168 | INFO    | Downloading BSE FY_2021_22 (report 1)...
+2026-11-26 12:52:18,429 | INFO    | SUCCESS: BSE.pdf
+2026-11-26 12:52:18,569 | INFO    | Downloading BSE FY_2022_23 (report 1)...
+2026-11-26 12:52:24,411 | INFO    | SUCCESS: BSE.pdf
+2026-11-26 12:52:24,445 | INFO    | SKIPPED (already downloaded): BSE.pdf
+2026-11-26 12:52:24,510 | INFO    | SKIPPED (already downloaded): BSE.pdf
+2026-11-26 12:52:24,571 | INFO    | SKIPPED (already downloaded): BSE.pdf
+2026-11-26 12:52:26,609 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:26,609 | INFO    | Processing: BAJAJ-AUTO
+2026-11-26 12:52:27,054 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:52:27,056 | INFO    | SKIPPED (already downloaded): BAJAJ-AUTO.pdf
+2026-11-26 12:52:27,087 | INFO    | SKIPPED (already downloaded): BAJAJ-AUTO.pdf
+2026-11-26 12:52:27,109 | INFO    | SKIPPED (already downloaded): BAJAJ-AUTO.pdf
+2026-11-26 12:52:27,158 | INFO    | SKIPPED (already downloaded): BAJAJ-AUTO.pdf
+2026-11-26 12:52:27,211 | INFO    | SKIPPED (already downloaded): BAJAJ-AUTO.pdf
+2026-11-26 12:52:29,284 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:29,285 | INFO    | Processing: BAJFINANCE
+2026-11-26 12:52:29,394 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:52:29,397 | INFO    | SKIPPED (already downloaded): BAJFINANCE.pdf
+2026-11-26 12:52:29,467 | INFO    | SKIPPED (already downloaded): BAJFINANCE.pdf
+2026-11-26 12:52:29,504 | INFO    | SKIPPED (already downloaded): BAJFINANCE.pdf
+2026-11-26 12:52:29,552 | INFO    | SKIPPED (already downloaded): BAJFINANCE.pdf
+2026-11-26 12:52:29,583 | INFO    | SKIPPED (already downloaded): BAJFINANCE.pdf
+2026-11-26 12:52:31,657 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:31,657 | INFO    | Processing: BAJAJFINSV
+2026-11-26 12:52:31,988 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:52:31,990 | INFO    | SKIPPED (already downloaded): BAJAJFINSV.pdf
+2026-11-26 12:52:32,012 | INFO    | SKIPPED (already downloaded): BAJAJFINSV.pdf
+2026-11-26 12:52:32,057 | INFO    | SKIPPED (already downloaded): BAJAJFINSV.pdf
+2026-11-26 12:52:32,111 | WARNING | BAJAJFINSV FY_2024_25: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:52:32,112 | INFO    | SKIPPED (already downloaded): BAJAJFINSV.pdf
+2026-11-26 12:52:32,119 | INFO    | SKIPPED (already downloaded): BAJAJFINSV.pdf
+2026-11-26 12:52:34,165 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:34,166 | INFO    | Processing: BEL
+2026-11-26 12:52:34,576 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:52:34,579 | INFO    | SKIPPED (already downloaded): BEL.pdf
+2026-11-26 12:52:34,597 | INFO    | SKIPPED (already downloaded): BEL.pdf
+2026-11-26 12:52:34,625 | INFO    | SKIPPED (already downloaded): BEL.pdf
+2026-11-26 12:52:34,656 | INFO    | SKIPPED (already downloaded): BEL.pdf
+2026-11-26 12:52:34,693 | INFO    | SKIPPED (already downloaded): BEL.pdf
+2026-11-26 12:52:36,745 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:36,745 | INFO    | Processing: BHARTIARTL
+2026-11-26 12:52:36,874 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:52:36,877 | INFO    | SKIPPED (already downloaded): BHARTIARTL.pdf
+2026-11-26 12:52:36,913 | INFO    | SKIPPED (already downloaded): BHARTIARTL.pdf
+2026-11-26 12:52:36,947 | INFO    | SKIPPED (already downloaded): BHARTIARTL.pdf
+2026-11-26 12:52:37,001 | INFO    | SKIPPED (already downloaded): BHARTIARTL.pdf
+2026-11-26 12:52:37,046 | WARNING | BHARTIARTL FY_2025_26: SUSPECT_SIZE_MISMATCH
+2026-11-26 12:52:37,046 | INFO    | SKIPPED (already downloaded): BHARTIARTL.pdf
+2026-11-26 12:52:39,105 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:39,105 | INFO    | Processing: CIPLA
+2026-11-26 12:52:39,194 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:52:39,196 | INFO    | SKIPPED (already downloaded): CIPLA.pdf
+2026-11-26 12:52:39,265 | INFO    | SKIPPED (already downloaded): CIPLA.pdf
+2026-11-26 12:52:39,296 | INFO    | SKIPPED (already downloaded): CIPLA.pdf
+2026-11-26 12:52:39,328 | WARNING | CIPLA FY_2024_25: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:52:39,329 | INFO    | SKIPPED (already downloaded): CIPLA.pdf
+2026-11-26 12:52:39,339 | INFO    | SKIPPED (already downloaded): CIPLA.pdf
+2026-11-26 12:52:41,395 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:41,396 | INFO    | Processing: COALINDIA
+2026-11-26 12:52:41,519 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:52:41,520 | INFO    | Downloading COALINDIA FY_2021_22 (report 1)...
+2026-11-26 12:52:45,902 | WARNING | COALINDIA FY_2021_22: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:52:45,903 | INFO    | SUCCESS: COALINDIA.pdf
+2026-11-26 12:52:45,932 | INFO    | SKIPPED (already downloaded): COALINDIA.pdf
+2026-11-26 12:52:45,957 | INFO    | SKIPPED (already downloaded): COALINDIA.pdf
+2026-11-26 12:52:45,996 | INFO    | SKIPPED (already downloaded): COALINDIA.pdf
+2026-11-26 12:52:46,032 | WARNING | COALINDIA FY_2025_26: SUSPECT_SIZE_MISMATCH
+2026-11-26 12:52:46,033 | INFO    | SKIPPED (already downloaded): COALINDIA.pdf
+2026-11-26 12:52:48,101 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:48,101 | INFO    | Processing: DRREDDY
+2026-11-26 12:52:48,311 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:52:48,315 | INFO    | SKIPPED (already downloaded): DRREDDY.pdf
+2026-11-26 12:52:48,366 | INFO    | SKIPPED (already downloaded): DRREDDY.pdf
+2026-11-26 12:52:48,401 | INFO    | SKIPPED (already downloaded): DRREDDY.pdf
+2026-11-26 12:52:48,455 | WARNING | DRREDDY FY_2024_25: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:52:48,456 | INFO    | SKIPPED (already downloaded): DRREDDY.pdf
+2026-11-26 12:52:48,470 | INFO    | SKIPPED (already downloaded): DRREDDY.pdf
+2026-11-26 12:52:50,556 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:50,557 | INFO    | Processing: EICHERMOT
+2026-11-26 12:52:50,646 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:52:50,649 | INFO    | SKIPPED (already downloaded): EICHERMOT.pdf
+2026-11-26 12:52:50,705 | INFO    | Downloading EICHERMOT FY_2022_23 (report 1)...
+2026-11-26 12:52:56,564 | INFO    | SUCCESS: EICHERMOT.pdf
+2026-11-26 12:52:56,607 | INFO    | SKIPPED (already downloaded): EICHERMOT.pdf
+2026-11-26 12:52:56,663 | INFO    | SKIPPED (already downloaded): EICHERMOT.pdf
+2026-11-26 12:52:56,733 | INFO    | SKIPPED (already downloaded): EICHERMOT.pdf
+2026-11-26 12:52:58,782 | INFO    | ------------------------------------------------------------
+2026-11-26 12:52:58,782 | INFO    | Processing: ETERNAL
+2026-11-26 12:52:59,004 | INFO    | Reports listed by NSE (all years): 5
+2026-11-26 12:52:59,024 | INFO    | SKIPPED (already downloaded): ETERNAL.pdf
+2026-11-26 12:52:59,072 | INFO    | Downloading ETERNAL FY_2022_23 (report 1)...
+2026-11-26 12:53:09,609 | INFO    | SUCCESS: ETERNAL.pdf
+2026-11-26 12:53:09,681 | INFO    | SKIPPED (already downloaded): ETERNAL.pdf
+2026-11-26 12:53:09,807 | INFO    | SKIPPED (already downloaded): ETERNAL.pdf
+2026-11-26 12:53:09,910 | INFO    | SKIPPED (already downloaded): ETERNAL.pdf
+2026-11-26 12:53:11,994 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:11,994 | INFO    | Processing: GRASIM
+2026-11-26 12:53:12,247 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:12,266 | INFO    | SKIPPED (already downloaded): GRASIM.pdf
+2026-11-26 12:53:12,288 | INFO    | SKIPPED (already downloaded): GRASIM.pdf
+2026-11-26 12:53:12,331 | INFO    | SKIPPED (already downloaded): GRASIM.pdf
+2026-11-26 12:53:12,371 | INFO    | SKIPPED (already downloaded): GRASIM.pdf
+2026-11-26 12:53:12,399 | INFO    | SKIPPED (already downloaded): GRASIM.pdf
+2026-11-26 12:53:14,437 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:14,437 | INFO    | Processing: HCLTECH
+2026-11-26 12:53:14,591 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:14,611 | INFO    | SKIPPED (already downloaded): HCLTECH.pdf
+2026-11-26 12:53:14,638 | INFO    | SKIPPED (already downloaded): HCLTECH.pdf
+2026-11-26 12:53:14,674 | INFO    | SKIPPED (already downloaded): HCLTECH.pdf
+2026-11-26 12:53:14,750 | INFO    | SKIPPED (already downloaded): HCLTECH.pdf
+2026-11-26 12:53:14,791 | INFO    | SKIPPED (already downloaded): HCLTECH.pdf
+2026-11-26 12:53:16,842 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:16,842 | INFO    | Processing: HDFCBANK
+2026-11-26 12:53:17,013 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:53:17,034 | INFO    | SKIPPED (already downloaded): HDFCBANK.pdf
+2026-11-26 12:53:17,068 | INFO    | SKIPPED (already downloaded): HDFCBANK.pdf
+2026-11-26 12:53:17,103 | INFO    | SKIPPED (already downloaded): HDFCBANK.pdf
+2026-11-26 12:53:17,146 | INFO    | SKIPPED (already downloaded): HDFCBANK.pdf
+2026-11-26 12:53:17,165 | INFO    | SKIPPED (already downloaded): HDFCBANK_2.pdf
+2026-11-26 12:53:17,188 | INFO    | SKIPPED (already downloaded): HDFCBANK.pdf
+2026-11-26 12:53:19,222 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:19,222 | INFO    | Processing: HDFCLIFE
+2026-11-26 12:53:19,406 | INFO    | Reports listed by NSE (all years): 9
+2026-11-26 12:53:19,426 | INFO    | SKIPPED (already downloaded): HDFCLIFE.pdf
+2026-11-26 12:53:19,453 | INFO    | SKIPPED (already downloaded): HDFCLIFE.pdf
+2026-11-26 12:53:19,498 | INFO    | SKIPPED (already downloaded): HDFCLIFE.pdf
+2026-11-26 12:53:19,521 | INFO    | SKIPPED (already downloaded): HDFCLIFE.pdf
+2026-11-26 12:53:19,546 | INFO    | SKIPPED (already downloaded): HDFCLIFE.pdf
+2026-11-26 12:53:21,585 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:21,585 | INFO    | Processing: HINDALCO
+2026-11-26 12:53:21,690 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:21,690 | INFO    | Downloading HINDALCO FY_2021_22 (report 1)...
+2026-11-26 12:53:25,338 | INFO    | SUCCESS: HINDALCO.pdf
+2026-11-26 12:53:25,365 | INFO    | SKIPPED (already downloaded): HINDALCO.pdf
+2026-11-26 12:53:25,411 | INFO    | SKIPPED (already downloaded): HINDALCO.pdf
+2026-11-26 12:53:25,446 | INFO    | SKIPPED (already downloaded): HINDALCO.pdf
+2026-11-26 12:53:25,484 | INFO    | SKIPPED (already downloaded): HINDALCO.pdf
+2026-11-26 12:53:27,524 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:27,524 | INFO    | Processing: HINDUNILVR
+2026-11-26 12:53:27,721 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:27,735 | INFO    | SKIPPED (already downloaded): HINDUNILVR.pdf
+2026-11-26 12:53:27,762 | INFO    | SKIPPED (already downloaded): HINDUNILVR.pdf
+2026-11-26 12:53:27,793 | INFO    | SKIPPED (already downloaded): HINDUNILVR.pdf
+2026-11-26 12:53:27,851 | INFO    | SKIPPED (already downloaded): HINDUNILVR.pdf
+2026-11-26 12:53:27,922 | INFO    | SKIPPED (already downloaded): HINDUNILVR.pdf
+2026-11-26 12:53:29,988 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:29,988 | INFO    | Processing: ICICIBANK
+2026-11-26 12:53:30,100 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:53:30,111 | INFO    | SKIPPED (already downloaded): ICICIBANK.pdf
+2026-11-26 12:53:30,144 | INFO    | SKIPPED (already downloaded): ICICIBANK.pdf
+2026-11-26 12:53:30,172 | INFO    | SKIPPED (already downloaded): ICICIBANK.pdf
+2026-11-26 12:53:30,206 | INFO    | SKIPPED (already downloaded): ICICIBANK.pdf
+2026-11-26 12:53:30,262 | INFO    | SKIPPED (already downloaded): ICICIBANK.pdf
+2026-11-26 12:53:32,332 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:32,333 | INFO    | Processing: ITC
+2026-11-26 12:53:32,536 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:53:32,555 | INFO    | SKIPPED (already downloaded): ITC.pdf
+2026-11-26 12:53:32,577 | INFO    | SKIPPED (already downloaded): ITC.pdf
+2026-11-26 12:53:32,625 | INFO    | SKIPPED (already downloaded): ITC.pdf
+2026-11-26 12:53:32,690 | INFO    | SKIPPED (already downloaded): ITC.pdf
+2026-11-26 12:53:32,747 | INFO    | SKIPPED (already downloaded): ITC.pdf
+2026-11-26 12:53:34,796 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:34,797 | INFO    | Processing: INFY
+2026-11-26 12:53:34,925 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:34,946 | INFO    | SKIPPED (already downloaded): INFY.pdf
+2026-11-26 12:53:34,985 | INFO    | SKIPPED (already downloaded): INFY.pdf
+2026-11-26 12:53:35,034 | INFO    | SKIPPED (already downloaded): INFY.pdf
+2026-11-26 12:53:35,074 | INFO    | SKIPPED (already downloaded): INFY.pdf
+2026-11-26 12:53:35,097 | INFO    | SKIPPED (already downloaded): INFY.pdf
+2026-11-26 12:53:35,124 | INFO    | SKIPPED (already downloaded): INFY_2.pdf
+2026-11-26 12:53:37,164 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:37,164 | INFO    | Processing: INDIGO
+2026-11-26 12:53:37,288 | INFO    | Reports listed by NSE (all years): 11
+2026-11-26 12:53:37,293 | INFO    | SKIPPED (already downloaded): INDIGO.pdf
+2026-11-26 12:53:37,315 | INFO    | SKIPPED (already downloaded): INDIGO.pdf
+2026-11-26 12:53:37,350 | INFO    | SKIPPED (already downloaded): INDIGO.pdf
+2026-11-26 12:53:37,396 | INFO    | SKIPPED (already downloaded): INDIGO.pdf
+2026-11-26 12:53:37,436 | INFO    | SKIPPED (already downloaded): INDIGO.pdf
+2026-11-26 12:53:39,479 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:39,479 | INFO    | Processing: JSWSTEEL
+2026-11-26 12:53:39,586 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:39,612 | INFO    | SKIPPED (already downloaded): JSWSTEEL.pdf
+2026-11-26 12:53:39,640 | INFO    | Downloading JSWSTEEL FY_2022_23 (report 1)...
+2026-11-26 12:53:47,811 | INFO    | SUCCESS: JSWSTEEL.pdf
+2026-11-26 12:53:47,847 | INFO    | SKIPPED (already downloaded): JSWSTEEL.pdf
+2026-11-26 12:53:47,894 | INFO    | SKIPPED (already downloaded): JSWSTEEL.pdf
+2026-11-26 12:53:47,938 | INFO    | SKIPPED (already downloaded): JSWSTEEL.pdf
+2026-11-26 12:53:49,999 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:49,999 | INFO    | Processing: JIOFIN
+2026-11-26 12:53:50,398 | INFO    | Reports listed by NSE (all years): 3
+2026-11-26 12:53:50,398 | WARNING | NOT FOUND: JIOFIN - FY_2021_22
+2026-11-26 12:53:50,398 | WARNING | NOT FOUND: JIOFIN - FY_2022_23
+2026-11-26 12:53:50,401 | INFO    | SKIPPED (already downloaded): JIOFIN.pdf
+2026-11-26 12:53:50,425 | INFO    | SKIPPED (already downloaded): JIOFIN.pdf
+2026-11-26 12:53:50,510 | INFO    | SKIPPED (already downloaded): JIOFIN.pdf
+2026-11-26 12:53:52,536 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:52,536 | INFO    | Processing: KOTAKBANK
+2026-11-26 12:53:52,632 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:52,652 | INFO    | SKIPPED (already downloaded): KOTAKBANK.pdf
+2026-11-26 12:53:52,698 | INFO    | SKIPPED (already downloaded): KOTAKBANK.pdf
+2026-11-26 12:53:52,748 | INFO    | SKIPPED (already downloaded): KOTAKBANK.pdf
+2026-11-26 12:53:52,802 | INFO    | SKIPPED (already downloaded): KOTAKBANK.pdf
+2026-11-26 12:53:52,833 | INFO    | SKIPPED (already downloaded): KOTAKBANK.pdf
+2026-11-26 12:53:54,872 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:54,872 | INFO    | Processing: LT
+2026-11-26 12:53:55,209 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:55,210 | INFO    | Downloading LT FY_2021_22 (report 1)...
+2026-11-26 12:53:55,654 | WARNING | UNAVAILABLE ON NSE (HTTP 404): LT FY_2021_22
+2026-11-26 12:53:55,658 | INFO    | SKIPPED (already downloaded): LT.pdf
+2026-11-26 12:53:55,712 | INFO    | SKIPPED (already downloaded): LT.pdf
+2026-11-26 12:53:55,759 | INFO    | SKIPPED (already downloaded): LT.pdf
+2026-11-26 12:53:56,347 | INFO    | SKIPPED (already downloaded): LT.pdf
+2026-11-26 12:53:58,433 | INFO    | ------------------------------------------------------------
+2026-11-26 12:53:58,434 | INFO    | Processing: M&M
+2026-11-26 12:53:58,554 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:53:58,575 | INFO    | SKIPPED (already downloaded): M_M.pdf
+2026-11-26 12:53:58,630 | INFO    | SKIPPED (already downloaded): M_M.pdf
+2026-11-26 12:53:58,678 | INFO    | SKIPPED (already downloaded): M_M.pdf
+2026-11-26 12:53:58,744 | WARNING | M&M FY_2024_25: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:53:58,744 | INFO    | SKIPPED (already downloaded): M_M.pdf
+2026-11-26 12:53:58,781 | INFO    | SKIPPED (already downloaded): M_M.pdf
+2026-11-26 12:54:00,829 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:00,829 | INFO    | Processing: MARUTI
+2026-11-26 12:54:00,918 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:00,938 | INFO    | SKIPPED (already downloaded): MARUTI.pdf
+2026-11-26 12:54:00,995 | INFO    | SKIPPED (already downloaded): MARUTI.pdf
+2026-11-26 12:54:01,027 | INFO    | SKIPPED (already downloaded): MARUTI.pdf
+2026-11-26 12:54:01,093 | INFO    | SKIPPED (already downloaded): MARUTI.pdf
+2026-11-26 12:54:01,166 | INFO    | SKIPPED (already downloaded): MARUTI.pdf
+2026-11-26 12:54:03,226 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:03,226 | INFO    | Processing: MAXHEALTH
+2026-11-26 12:54:03,670 | INFO    | Reports listed by NSE (all years): 6
+2026-11-26 12:54:03,674 | INFO    | SKIPPED (already downloaded): MAXHEALTH.pdf
+2026-11-26 12:54:03,716 | INFO    | Downloading MAXHEALTH FY_2022_23 (report 1)...
+2026-11-26 12:54:11,106 | INFO    | SUCCESS: MAXHEALTH.pdf
+2026-11-26 12:54:11,141 | INFO    | SKIPPED (already downloaded): MAXHEALTH.pdf
+2026-11-26 12:54:11,182 | WARNING | MAXHEALTH FY_2024_25: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:54:11,182 | INFO    | SKIPPED (already downloaded): MAXHEALTH.pdf
+2026-11-26 12:54:11,191 | INFO    | SKIPPED (already downloaded): MAXHEALTH.pdf
+2026-11-26 12:54:13,236 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:13,236 | INFO    | Processing: NTPC
+2026-11-26 12:54:13,789 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:13,792 | INFO    | SKIPPED (already downloaded): NTPC.pdf
+2026-11-26 12:54:13,850 | INFO    | SKIPPED (already downloaded): NTPC.pdf
+2026-11-26 12:54:13,897 | INFO    | SKIPPED (already downloaded): NTPC.pdf
+2026-11-26 12:54:13,955 | INFO    | SKIPPED (already downloaded): NTPC.pdf
+2026-11-26 12:54:13,998 | WARNING | NTPC FY_2025_26: SUSPECT_SIZE_MISMATCH
+2026-11-26 12:54:13,998 | INFO    | SKIPPED (already downloaded): NTPC.pdf
+2026-11-26 12:54:16,053 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:16,053 | INFO    | Processing: NESTLEIND
+2026-11-26 12:54:16,233 | INFO    | Reports listed by NSE (all years): 3
+2026-11-26 12:54:16,233 | WARNING | NOT FOUND: NESTLEIND - FY_2021_22
+2026-11-26 12:54:16,233 | WARNING | NOT FOUND: NESTLEIND - FY_2022_23
+2026-11-26 12:54:16,236 | INFO    | SKIPPED (already downloaded): NESTLEIND.pdf
+2026-11-26 12:54:16,261 | INFO    | SKIPPED (already downloaded): NESTLEIND.pdf
+2026-11-26 12:54:16,321 | WARNING | NESTLEIND FY_2025_26: SUSPECT_SIZE_MISMATCH
+2026-11-26 12:54:16,321 | INFO    | SKIPPED (already downloaded): NESTLEIND.pdf
+2026-11-26 12:54:18,339 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:18,339 | INFO    | Processing: ONGC
+2026-11-26 12:54:18,429 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:18,451 | INFO    | SKIPPED (already downloaded): ONGC.pdf
+2026-11-26 12:54:18,515 | INFO    | Downloading ONGC FY_2022_23 (report 1)...
+2026-11-26 12:54:18,794 | WARNING | UNAVAILABLE ON NSE (HTTP 404): ONGC FY_2022_23
+2026-11-26 12:54:18,800 | INFO    | SKIPPED (already downloaded): ONGC.pdf
+2026-11-26 12:54:18,872 | INFO    | SKIPPED (already downloaded): ONGC.pdf
+2026-11-26 12:54:18,895 | INFO    | SKIPPED (already downloaded): ONGC.pdf
+2026-11-26 12:54:20,969 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:20,969 | INFO    | Processing: POWERGRID
+2026-11-26 12:54:21,154 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:21,161 | INFO    | SKIPPED (already downloaded): POWERGRID.pdf
+2026-11-26 12:54:21,257 | INFO    | SKIPPED (already downloaded): POWERGRID.pdf
+2026-11-26 12:54:21,307 | INFO    | SKIPPED (already downloaded): POWERGRID.pdf
+2026-11-26 12:54:21,364 | WARNING | POWERGRID FY_2024_25: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:54:21,364 | INFO    | SKIPPED (already downloaded): POWERGRID.pdf
+2026-11-26 12:54:21,475 | INFO    | SKIPPED (already downloaded): POWERGRID.pdf
+2026-11-26 12:54:23,577 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:23,577 | INFO    | Processing: RELIANCE
+2026-11-26 12:54:23,736 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:23,756 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:54:23,805 | INFO    | Downloading RELIANCE FY_2022_23 (report 1)...
+2026-11-26 12:54:24,058 | WARNING | UNAVAILABLE ON NSE (HTTP 404): RELIANCE FY_2022_23
+2026-11-26 12:54:24,059 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:54:24,093 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:54:24,120 | INFO    | SKIPPED (already downloaded): RELIANCE.pdf
+2026-11-26 12:54:26,162 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:26,162 | INFO    | Processing: SBILIFE
+2026-11-26 12:54:26,304 | INFO    | Reports listed by NSE (all years): 9
+2026-11-26 12:54:26,307 | INFO    | SKIPPED (already downloaded): SBILIFE.pdf
+2026-11-26 12:54:26,339 | INFO    | SKIPPED (already downloaded): SBILIFE.pdf
+2026-11-26 12:54:26,372 | INFO    | SKIPPED (already downloaded): SBILIFE.pdf
+2026-11-26 12:54:26,400 | INFO    | SKIPPED (already downloaded): SBILIFE.pdf
+2026-11-26 12:54:26,429 | INFO    | SKIPPED (already downloaded): SBILIFE.pdf
+2026-11-26 12:54:28,471 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:28,472 | INFO    | Processing: SHRIRAMFIN
+2026-11-26 12:54:28,749 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:28,758 | INFO    | SKIPPED (already downloaded): SHRIRAMFIN.pdf
+2026-11-26 12:54:28,775 | INFO    | SKIPPED (already downloaded): SHRIRAMFIN.pdf
+2026-11-26 12:54:28,795 | INFO    | SKIPPED (already downloaded): SHRIRAMFIN.pdf
+2026-11-26 12:54:28,824 | INFO    | SKIPPED (already downloaded): SHRIRAMFIN.pdf
+2026-11-26 12:54:28,859 | INFO    | SKIPPED (already downloaded): SHRIRAMFIN.pdf
+2026-11-26 12:54:30,906 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:30,906 | INFO    | Processing: SBIN
+2026-11-26 12:54:30,999 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:31,022 | INFO    | SKIPPED (already downloaded): SBIN.pdf
+2026-11-26 12:54:31,063 | INFO    | SKIPPED (already downloaded): SBIN.pdf
+2026-11-26 12:54:31,105 | INFO    | SKIPPED (already downloaded): SBIN.pdf
+2026-11-26 12:54:31,152 | INFO    | SKIPPED (already downloaded): SBIN.pdf
+2026-11-26 12:54:31,193 | INFO    | SKIPPED (already downloaded): SBIN.pdf
+2026-11-26 12:54:33,258 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:33,258 | INFO    | Processing: SUNPHARMA
+2026-11-26 12:54:33,349 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:33,350 | INFO    | Downloading SUNPHARMA FY_2021_22 (report 1)...
+2026-11-26 12:54:39,886 | INFO    | SUCCESS: SUNPHARMA.pdf
+2026-11-26 12:54:39,912 | INFO    | Downloading SUNPHARMA FY_2022_23 (report 1)...
+2026-11-26 12:54:43,508 | INFO    | SUCCESS: SUNPHARMA.pdf
+2026-11-26 12:54:43,527 | INFO    | SKIPPED (already downloaded): SUNPHARMA.pdf
+2026-11-26 12:54:43,552 | INFO    | SKIPPED (already downloaded): SUNPHARMA.pdf
+2026-11-26 12:54:43,591 | INFO    | SKIPPED (already downloaded): SUNPHARMA.pdf
+2026-11-26 12:54:45,657 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:45,658 | INFO    | Processing: TCS
+2026-11-26 12:54:45,917 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:45,937 | INFO    | SKIPPED (already downloaded): TCS.pdf
+2026-11-26 12:54:45,964 | INFO    | SKIPPED (already downloaded): TCS.pdf
+2026-11-26 12:54:45,997 | INFO    | SKIPPED (already downloaded): TCS.pdf
+2026-11-26 12:54:46,028 | INFO    | SKIPPED (already downloaded): TCS.pdf
+2026-11-26 12:54:46,089 | INFO    | SKIPPED (already downloaded): TCS.pdf
+2026-11-26 12:54:48,130 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:48,131 | INFO    | Processing: TATACONSUM
+2026-11-26 12:54:48,232 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:48,252 | INFO    | SKIPPED (already downloaded): TATACONSUM.pdf
+2026-11-26 12:54:48,299 | INFO    | SKIPPED (already downloaded): TATACONSUM.pdf
+2026-11-26 12:54:48,336 | INFO    | SKIPPED (already downloaded): TATACONSUM.pdf
+2026-11-26 12:54:48,367 | INFO    | SKIPPED (already downloaded): TATACONSUM.pdf
+2026-11-26 12:54:48,402 | INFO    | SKIPPED (already downloaded): TATACONSUM.pdf
+2026-11-26 12:54:50,456 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:50,456 | INFO    | Processing: TMPV
+2026-11-26 12:54:50,556 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:50,575 | INFO    | SKIPPED (already downloaded): TMPV.pdf
+2026-11-26 12:54:50,608 | INFO    | SKIPPED (already downloaded): TMPV.pdf
+2026-11-26 12:54:50,639 | INFO    | SKIPPED (already downloaded): TMPV.pdf
+2026-11-26 12:54:50,689 | INFO    | SKIPPED (already downloaded): TMPV.pdf
+2026-11-26 12:54:50,754 | INFO    | SKIPPED (already downloaded): TMPV.pdf
+2026-11-26 12:54:52,829 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:52,829 | INFO    | Processing: TATASTEEL
+2026-11-26 12:54:52,928 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:52,949 | INFO    | SKIPPED (already downloaded): TATASTEEL.pdf
+2026-11-26 12:54:52,990 | INFO    | SKIPPED (already downloaded): TATASTEEL.pdf
+2026-11-26 12:54:53,054 | INFO    | SKIPPED (already downloaded): TATASTEEL.pdf
+2026-11-26 12:54:53,125 | INFO    | SKIPPED (already downloaded): TATASTEEL.pdf
+2026-11-26 12:54:53,151 | INFO    | SKIPPED (already downloaded): TATASTEEL.pdf
+2026-11-26 12:54:55,216 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:55,216 | INFO    | Processing: TECHM
+2026-11-26 12:54:55,321 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:55,325 | INFO    | SKIPPED (already downloaded): TECHM.pdf
+2026-11-26 12:54:55,367 | INFO    | SKIPPED (already downloaded): TECHM.pdf
+2026-11-26 12:54:55,405 | INFO    | SKIPPED (already downloaded): TECHM.pdf
+2026-11-26 12:54:55,455 | INFO    | SKIPPED (already downloaded): TECHM.pdf
+2026-11-26 12:54:55,490 | INFO    | SKIPPED (already downloaded): TECHM.pdf
+2026-11-26 12:54:57,548 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:57,548 | INFO    | Processing: TITAN
+2026-11-26 12:54:57,652 | INFO    | Reports listed by NSE (all years): 16
+2026-11-26 12:54:57,672 | INFO    | SKIPPED (already downloaded): TITAN.pdf
+2026-11-26 12:54:57,702 | INFO    | SKIPPED (already downloaded): TITAN.pdf
+2026-11-26 12:54:57,735 | INFO    | SKIPPED (already downloaded): TITAN.pdf
+2026-11-26 12:54:57,803 | WARNING | TITAN FY_2024_25: SUSPECT_NO_PDF_END_MARKER
+2026-11-26 12:54:57,804 | INFO    | SKIPPED (already downloaded): TITAN.pdf
+2026-11-26 12:54:57,818 | INFO    | SKIPPED (already downloaded): TITAN.pdf
+2026-11-26 12:54:59,874 | INFO    | ------------------------------------------------------------
+2026-11-26 12:54:59,875 | INFO    | Processing: TRENT
+2026-11-26 12:54:59,974 | INFO    | Reports listed by NSE (all years): 17
+2026-11-26 12:54:59,994 | INFO    | SKIPPED (already downloaded): TRENT.pdf
+2026-11-26 12:55:00,017 | INFO    | SKIPPED (already downloaded): TRENT.pdf
+2026-11-26 12:55:00,062 | INFO    | SKIPPED (already downloaded): TRENT.pdf
+2026-11-26 12:55:00,090 | INFO    | SKIPPED (already downloaded): TRENT.pdf
+2026-11-26 12:55:00,109 | INFO    | SKIPPED (already downloaded): TRENT.pdf
+2026-11-26 12:55:02,165 | INFO    | ------------------------------------------------------------
+2026-11-26 12:55:02,165 | INFO    | Processing: ULTRACEMCO
+2026-11-26 12:55:02,271 | INFO    | Reports listed by NSE (all years): 18
+2026-11-26 12:55:02,290 | INFO    | SKIPPED (already downloaded): ULTRACEMCO.pdf
+2026-11-26 12:55:02,329 | INFO    | SKIPPED (already downloaded): ULTRACEMCO.pdf
+2026-11-26 12:55:02,405 | INFO    | SKIPPED (already downloaded): ULTRACEMCO.pdf
+2026-11-26 12:55:02,489 | INFO    | SKIPPED (already downloaded): ULTRACEMCO.pdf
+2026-11-26 12:55:02,540 | INFO    | SKIPPED (already downloaded): ULTRACEMCO.pdf
+2026-11-26 12:55:04,594 | INFO    | ============================================================
+2026-11-26 12:55:04,594 | INFO    | RUN SUMMARY
+2026-11-26 12:55:04,594 | INFO    | ============================================================
+2026-11-26 12:55:04,595 | INFO    | DOWNLOADED:          13
+2026-11-26 12:55:04,595 | INFO    | ALREADY_DOWNLOADED:  233
+2026-11-26 12:55:04,596 | INFO    | NOT_FOUND:           4
+2026-11-26 12:55:04,596 | INFO    | UNAVAILABLE_ON_NSE:  3
+2026-11-26 12:55:04,597 | INFO    | FAILED:              0
+2026-11-26 12:55:04,597 | INFO    | SUSPECT files:       13  (see 'integrity_check' column)
+2026-11-26 12:55:04,599 | INFO    | Log rows in total: 253 | duplicate keys: 0
+2026-11-26 12:55:04,599 | INFO    | Download log: C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_log.csv
+2026-11-26 12:55:04,599 | INFO    | Run log:      C:\Users\diyaj\OneDrive\Desktop\ml\data\raw\download_logs\annual_report_download_run.log
+2026-11-26 12:55:04,599 | INFO    | PROCESS COMPLETED
+2026-11-26 13:10:06,323 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:07,463 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:07,463 | INFO    | RECOVER BAJAJFINSV FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:07,939 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:07,940 | INFO    | RECOVER BHARTIARTL FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:10:14,292 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_SIZE_MISMATCH
+2026-11-26 13:10:14,293 | INFO    | RECOVER CIPLA FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:14,735 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:14,735 | INFO    | RECOVER COALINDIA FY_2021_22 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:15,658 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: BadZipFile: File is not a zip file
+2026-11-26 13:10:15,658 | INFO    | RECOVER COALINDIA FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:10:20,121 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_SIZE_MISMATCH
+2026-11-26 13:10:20,121 | INFO    | RECOVER DRREDDY FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:21,044 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:21,045 | INFO    | RECOVER M&M FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:24,206 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:24,207 | INFO    | RECOVER MAXHEALTH FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:25,891 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:25,892 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:10:26,592 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_SIZE_MISMATCH
+2026-11-26 13:10:26,592 | INFO    | RECOVER NTPC FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:10:31,360 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_SIZE_MISMATCH
+2026-11-26 13:10:31,360 | INFO    | RECOVER POWERGRID FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:40,856 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:40,856 | INFO    | RECOVER TITAN FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:10:43,240 | INFO    |   -> STILL_INCOMPLETE | NSE_RETRY: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:10:43,240 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 13:10:43,243 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Company not yet listed; first annual report is FY2023-24 (web search of jfs.in / BSE / NSE found non
+2026-11-26 13:10:43,243 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 13:10:43,246 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Company not yet listed; first annual report is FY2023-24 (web search of jfs.in / BSE / NSE found non
+2026-11-26 13:10:43,246 | INFO    | RECOVER LT FY_2021_22 (MISSING_UNAVAILABLE_ON_NSE)
+2026-11-26 13:10:50,793 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | COMPANY_IR: WRONG_DOCUMENT
+2026-11-26 13:10:50,793 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 13:10:50,795 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Only calendar-year (Jan-Dec) reports exist before the 2023-24 period change; no April-March report f
+2026-11-26 13:10:50,796 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 13:10:50,799 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Only calendar-year (Jan-Dec 2022) report exists on BSE; its period does not match FY2022-23 (Apr-Mar
+2026-11-26 13:10:50,799 | INFO    | RECOVER ONGC FY_2022_23 (MISSING_UNAVAILABLE_ON_NSE)
+2026-11-26 13:10:56,494 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | BSE_FILING: WRONG_DOCUMENT
+2026-11-26 13:10:56,494 | INFO    | RECOVER RELIANCE FY_2022_23 (MISSING_UNAVAILABLE_ON_NSE)
+2026-11-26 13:11:05,164 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 13:11:05,167 | INFO    | RECOVERY SUMMARY:
+recovery_status
+STILL_INCOMPLETE              13
+NOT_AVAILABLE_AFTER_SEARCH     6
+RECOVERED_VERIFIED             1
+2026-11-26 13:13:24,785 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:13:27,357 | INFO    |   -> RECOVERY_NOT_NEEDED | Only the REVISED report (#2) is truncated; the original report (#1) is complete and verified. Use #1
+2026-11-26 13:13:27,357 | INFO    | RECOVER BAJAJFINSV FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:13:27,961 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | bajajfinserv.in publishes only a web edition plus per-section PDFs (no single full report PDF found)
+2026-11-26 13:13:27,963 | INFO    | RECOVER BHARTIARTL FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:13:37,719 | INFO    |   -> STILL_INCOMPLETE | COMPANY_IR: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:13:37,719 | INFO    | RECOVER CIPLA FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:13:46,640 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 13:13:46,640 | INFO    | RECOVER COALINDIA FY_2021_22 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:13:55,766 | INFO    |   -> STILL_INCOMPLETE | COMPANY_IR: SUSPECT_PAGES_OR_STATEMENTS_MISSING
+2026-11-26 13:13:55,766 | INFO    | RECOVER COALINDIA FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:14:24,430 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 13:14:24,431 | INFO    | RECOVER DRREDDY FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:14:25,151 | INFO    |   -> SOURCE_BLOCKED | drreddys.com returns HTTP 403 to scripted access (not worked around); direct PDF URL not found. NSE 
+2026-11-26 13:14:25,151 | INFO    | RECOVER M&M FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:14:31,043 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | mahindra.com publishes the FY2025 report as web pages; no PDF download link found. NSE copy is trunc
+2026-11-26 13:14:31,044 | INFO    | RECOVER MAXHEALTH FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:14:32,029 | INFO    |   -> SOURCE_BLOCKED | maxhealthcare.in returns HTTP 403 to scripted access (not worked around); direct PDF URL not found. 
+2026-11-26 13:14:32,029 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:14:32,895 | INFO    |   -> SOURCE_BLOCKED | nestle.in returns HTTP 403 to scripted access (not worked around); no other official PDF found. NSE 
+2026-11-26 13:14:32,895 | INFO    | RECOVER NTPC FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:14:43,199 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | ntpc.co.in annual-report page is script-rendered; direct PDF link not found. NSE copy is truncated. 
+2026-11-26 13:14:43,199 | INFO    | RECOVER POWERGRID FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:15:16,732 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 13:15:16,732 | INFO    | RECOVER TITAN FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:15:30,444 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 13:15:30,445 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 13:15:30,448 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Company not yet listed; first annual report is FY2023-24 (web search of jfs.in / BSE / NSE found non
+2026-11-26 13:15:30,448 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 13:15:30,452 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Company not yet listed; first annual report is FY2023-24 (web search of jfs.in / BSE / NSE found non
+2026-11-26 13:15:30,452 | INFO    | RECOVER LT FY_2021_22 (MISSING_UNAVAILABLE_ON_NSE)
+2026-11-26 13:15:37,194 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | L&T's official 'IR 2022.pdf' is a 92-page integrated report WITHOUT financial statements (rejected);
+2026-11-26 13:15:37,194 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 13:15:37,198 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Only calendar-year (Jan-Dec) reports exist before the 2023-24 period change; no April-March report f
+2026-11-26 13:15:37,198 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 13:15:37,202 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Only calendar-year (Jan-Dec 2022) report exists on BSE; its period does not match FY2022-23 (Apr-Mar
+2026-11-26 13:15:37,203 | INFO    | RECOVER ONGC FY_2022_23 (MISSING_UNAVAILABLE_ON_NSE)
+2026-11-26 13:15:43,206 | INFO    |   -> RECOVERED_VERIFIED | Verified via BSE_FILING.
+2026-11-26 13:15:43,206 | INFO    | SKIP (already recovered): RELIANCE FY_2022_23
+2026-11-26 13:15:43,209 | INFO    | RECOVERY SUMMARY:
+recovery_status
+NOT_AVAILABLE_AFTER_SEARCH    8
+RECOVERED_VERIFIED            6
+SOURCE_BLOCKED                3
+STILL_INCOMPLETE              2
+RECOVERY_NOT_NEEDED           1
+2026-11-26 13:16:22,690 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:16:24,119 | INFO    |   -> RECOVERY_NOT_NEEDED | Only the REVISED report (#2) is truncated; the original report (#1) is complete and verified. Use #1
+2026-11-26 13:16:24,119 | INFO    | RECOVER BAJAJFINSV FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:16:24,977 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | bajajfinserv.in publishes only a web edition plus per-section PDFs (no single full report PDF found)
+2026-11-26 13:16:24,994 | INFO    | RECOVER BHARTIARTL FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:16:37,450 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 13:16:37,451 | INFO    | SKIP (already recovered): CIPLA FY_2024_25
+2026-11-26 13:16:37,451 | INFO    | RECOVER COALINDIA FY_2021_22 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:16:45,390 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 13:16:45,390 | INFO    | SKIP (already recovered): COALINDIA FY_2025_26
+2026-11-26 13:16:45,390 | INFO    | RECOVER DRREDDY FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:16:46,355 | INFO    |   -> SOURCE_BLOCKED | drreddys.com returns HTTP 403 to scripted access (not worked around); direct PDF URL not found. NSE 
+2026-11-26 13:16:46,355 | INFO    | RECOVER M&M FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:16:48,079 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | mahindra.com publishes the FY2025 report as web pages; no PDF download link found. NSE copy is trunc
+2026-11-26 13:16:48,079 | INFO    | RECOVER MAXHEALTH FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 13:16:48,582 | INFO    |   -> SOURCE_BLOCKED | maxhealthcare.in returns HTTP 403 to scripted access (not worked around); direct PDF URL not found. 
+2026-11-26 13:16:48,583 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:16:48,897 | INFO    |   -> SOURCE_BLOCKED | nestle.in returns HTTP 403 to scripted access (not worked around); no other official PDF found. NSE 
+2026-11-26 13:16:48,898 | INFO    | RECOVER NTPC FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 13:16:51,117 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | ntpc.co.in annual-report page is script-rendered; direct PDF link not found. NSE copy is truncated. 
+2026-11-26 13:16:51,117 | INFO    | SKIP (already recovered): POWERGRID FY_2024_25
+2026-11-26 13:16:51,117 | INFO    | SKIP (already recovered): TITAN FY_2024_25
+2026-11-26 13:16:51,117 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 13:16:51,122 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Company not yet listed; first annual report is FY2023-24 (web search of jfs.in / BSE / NSE found non
+2026-11-26 13:16:51,123 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 13:16:51,131 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Company not yet listed; first annual report is FY2023-24 (web search of jfs.in / BSE / NSE found non
+2026-11-26 13:16:51,131 | INFO    | RECOVER LT FY_2021_22 (MISSING_UNAVAILABLE_ON_NSE)
+2026-11-26 13:16:59,951 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | L&T's official 'IR 2022.pdf' is a 92-page integrated report WITHOUT financial statements (rejected);
+2026-11-26 13:16:59,951 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 13:16:59,955 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Only calendar-year (Jan-Dec) reports exist before the 2023-24 period change; no April-March report f
+2026-11-26 13:16:59,955 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 13:16:59,959 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Only calendar-year (Jan-Dec 2022) report exists on BSE; its period does not match FY2022-23 (Apr-Mar
+2026-11-26 13:16:59,959 | INFO    | SKIP (already recovered): ONGC FY_2022_23
+2026-11-26 13:16:59,959 | INFO    | SKIP (already recovered): RELIANCE FY_2022_23
+2026-11-26 13:16:59,962 | INFO    | RECOVERY SUMMARY:
+recovery_status
+RECOVERED_VERIFIED            8
+NOT_AVAILABLE_AFTER_SEARCH    8
+SOURCE_BLOCKED                3
+RECOVERY_NOT_NEEDED           1
+2026-11-26 19:59:37,216 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 19:59:38,560 | INFO    |   -> RECOVERY_NOT_NEEDED | Only the REVISED report (#2) is truncated; the original report (#1) is complete and verified. Use #1
+2026-11-26 19:59:38,560 | INFO    | RECOVER BAJAJFINSV FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 19:59:47,211 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | User-supplied bajajfinserv.in full-report PDF was tried, see last attempt. NSE copy is truncated. La
+2026-11-26 19:59:47,212 | INFO    | SKIP (already recovered): BHARTIARTL FY_2025_26
+2026-11-26 19:59:47,213 | INFO    | SKIP (already recovered): CIPLA FY_2024_25
+2026-11-26 19:59:47,213 | INFO    | SKIP (already recovered): COALINDIA FY_2021_22
+2026-11-26 19:59:47,214 | INFO    | SKIP (already recovered): COALINDIA FY_2025_26
+2026-11-26 19:59:47,214 | INFO    | RECOVER DRREDDY FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 19:59:54,193 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 19:59:54,194 | INFO    | RECOVER M&M FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:00:02,444 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | mahindra.com/annual-report-FY2025 is a flip-book web edition; no PDF download link in the page or in
+2026-11-26 20:00:02,445 | INFO    | RECOVER MAXHEALTH FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:00:11,222 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 20:00:11,224 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:00:12,972 | INFO    |   -> SOURCE_BLOCKED | nestle.in returns HTTP 403 to scripted access (not worked around); no other official PDF found. NSE 
+2026-11-26 20:00:12,972 | INFO    | RECOVER NTPC FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:00:21,678 | INFO    |   -> SOURCE_BLOCKED | ntpc.co.in/investors/annual-reports sits behind a bot-protection captcha (redirects to validate.perf
+2026-11-26 20:00:21,679 | INFO    | SKIP (already recovered): POWERGRID FY_2024_25
+2026-11-26 20:00:21,680 | INFO    | SKIP (already recovered): TITAN FY_2024_25
+2026-11-26 20:00:21,680 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:00:21,688 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: Jio Financial Services was demerged from Reliance Industries in 2023 and listed in Aug 202
+2026-11-26 20:00:21,689 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:00:21,696 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: no separate listed-company annual report before FY2023-24 (listed Aug 2023). jfs.in could 
+2026-11-26 20:00:21,696 | INFO    | RECOVER LT FY_2021_22 (MISSING_UNAVAILABLE_ON_NSE)
+2026-11-26 20:00:32,818 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 20:00:32,818 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:00:32,820 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2021) before changing to an April-March year; a calenda
+2026-11-26 20:00:32,821 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:00:32,824 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2022); that period does not match FY2022-23 (Apr-Mar) s
+2026-11-26 20:00:32,824 | INFO    | SKIP (already recovered): ONGC FY_2022_23
+2026-11-26 20:00:32,824 | INFO    | SKIP (already recovered): RELIANCE FY_2022_23
+2026-11-26 20:00:32,839 | INFO    | RECOVERY SUMMARY:
+recovery_status
+RECOVERED_VERIFIED            11
+NOT_AVAILABLE_AFTER_SEARCH     6
+SOURCE_BLOCKED                 2
+RECOVERY_NOT_NEEDED            1
+2026-11-26 20:01:04,280 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:01:05,593 | INFO    |   -> RECOVERY_NOT_NEEDED | Only the REVISED report (#2) is truncated; the original report (#1) is complete and verified. Use #1
+2026-11-26 20:01:05,593 | INFO    | RECOVER BAJAJFINSV FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:01:14,460 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | User-supplied bajajfinserv.in full-report PDF was tried, see last attempt. NSE copy is truncated. La
+2026-11-26 20:01:14,461 | INFO    | SKIP (already recovered): BHARTIARTL FY_2025_26
+2026-11-26 20:01:14,461 | INFO    | SKIP (already recovered): CIPLA FY_2024_25
+2026-11-26 20:01:14,461 | INFO    | SKIP (already recovered): COALINDIA FY_2021_22
+2026-11-26 20:01:14,461 | INFO    | SKIP (already recovered): COALINDIA FY_2025_26
+2026-11-26 20:01:14,461 | INFO    | SKIP (already recovered): DRREDDY FY_2024_25
+2026-11-26 20:01:14,461 | INFO    | RECOVER M&M FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:01:19,782 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | mahindra.com/annual-report-FY2025 is a flip-book web edition; no PDF download link in the page or in
+2026-11-26 20:01:19,782 | INFO    | SKIP (already recovered): MAXHEALTH FY_2024_25
+2026-11-26 20:01:19,782 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:01:21,464 | INFO    |   -> SOURCE_BLOCKED | nestle.in returns HTTP 403 to scripted access (not worked around); no other official PDF found. NSE 
+2026-11-26 20:01:21,465 | INFO    | RECOVER NTPC FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:01:28,891 | INFO    |   -> SOURCE_BLOCKED | ntpc.co.in/investors/annual-reports sits behind a bot-protection captcha (redirects to validate.perf
+2026-11-26 20:01:28,891 | INFO    | SKIP (already recovered): POWERGRID FY_2024_25
+2026-11-26 20:01:28,891 | INFO    | SKIP (already recovered): TITAN FY_2024_25
+2026-11-26 20:01:28,891 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:01:28,893 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: Jio Financial Services was demerged from Reliance Industries in 2023 and listed in Aug 202
+2026-11-26 20:01:28,893 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:01:28,896 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: no separate listed-company annual report before FY2023-24 (listed Aug 2023). jfs.in could 
+2026-11-26 20:01:28,896 | INFO    | SKIP (already recovered): LT FY_2021_22
+2026-11-26 20:01:28,896 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:01:28,898 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2021) before changing to an April-March year; a calenda
+2026-11-26 20:01:28,898 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:01:28,900 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2022); that period does not match FY2022-23 (Apr-Mar) s
+2026-11-26 20:01:28,900 | INFO    | SKIP (already recovered): ONGC FY_2022_23
+2026-11-26 20:01:28,900 | INFO    | SKIP (already recovered): RELIANCE FY_2022_23
+2026-11-26 20:01:28,902 | INFO    | RECOVERY SUMMARY:
+recovery_status
+RECOVERED_VERIFIED            11
+NOT_AVAILABLE_AFTER_SEARCH     6
+SOURCE_BLOCKED                 2
+RECOVERY_NOT_NEEDED            1
+2026-11-26 20:01:45,484 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:01:48,896 | INFO    |   -> RECOVERY_NOT_NEEDED | Only the REVISED report (#2) is truncated; the original report (#1) is complete and verified. Use #1
+2026-11-26 20:01:48,896 | INFO    | RECOVER BAJAJFINSV FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:01:56,694 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 20:01:56,694 | INFO    | SKIP (already recovered): BHARTIARTL FY_2025_26
+2026-11-26 20:01:56,694 | INFO    | SKIP (already recovered): CIPLA FY_2024_25
+2026-11-26 20:01:56,694 | INFO    | SKIP (already recovered): COALINDIA FY_2021_22
+2026-11-26 20:01:56,694 | INFO    | SKIP (already recovered): COALINDIA FY_2025_26
+2026-11-26 20:01:56,694 | INFO    | SKIP (already recovered): DRREDDY FY_2024_25
+2026-11-26 20:01:56,694 | INFO    | RECOVER M&M FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:02:04,940 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | mahindra.com/annual-report-FY2025 is a flip-book web edition; no PDF download link in the page or in
+2026-11-26 20:02:04,941 | INFO    | SKIP (already recovered): MAXHEALTH FY_2024_25
+2026-11-26 20:02:04,941 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:02:05,652 | INFO    |   -> SOURCE_BLOCKED | nestle.in returns HTTP 403 to scripted access (not worked around); no other official PDF found. NSE 
+2026-11-26 20:02:05,652 | INFO    | RECOVER NTPC FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:02:15,396 | INFO    |   -> SOURCE_BLOCKED | ntpc.co.in/investors/annual-reports sits behind a bot-protection captcha (redirects to validate.perf
+2026-11-26 20:02:15,396 | INFO    | SKIP (already recovered): POWERGRID FY_2024_25
+2026-11-26 20:02:15,396 | INFO    | SKIP (already recovered): TITAN FY_2024_25
+2026-11-26 20:02:15,396 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:02:15,401 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: Jio Financial Services was demerged from Reliance Industries in 2023 and listed in Aug 202
+2026-11-26 20:02:15,401 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:02:15,404 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: no separate listed-company annual report before FY2023-24 (listed Aug 2023). jfs.in could 
+2026-11-26 20:02:15,404 | INFO    | SKIP (already recovered): LT FY_2021_22
+2026-11-26 20:02:15,405 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:02:15,408 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2021) before changing to an April-March year; a calenda
+2026-11-26 20:02:15,408 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:02:15,410 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2022); that period does not match FY2022-23 (Apr-Mar) s
+2026-11-26 20:02:15,410 | INFO    | SKIP (already recovered): ONGC FY_2022_23
+2026-11-26 20:02:15,410 | INFO    | SKIP (already recovered): RELIANCE FY_2022_23
+2026-11-26 20:02:15,412 | INFO    | RECOVERY SUMMARY:
+recovery_status
+RECOVERED_VERIFIED            12
+NOT_AVAILABLE_AFTER_SEARCH     5
+SOURCE_BLOCKED                 2
+RECOVERY_NOT_NEEDED            1
+2026-11-26 20:08:11,864 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:08:14,029 | INFO    |   -> RECOVERY_NOT_NEEDED | Only the REVISED report (#2) is truncated; the original report (#1) is complete and verified. Use #1
+2026-11-26 20:08:14,030 | INFO    | SKIP (already recovered): BAJAJFINSV FY_2024_25
+2026-11-26 20:08:14,030 | INFO    | SKIP (already recovered): BHARTIARTL FY_2025_26
+2026-11-26 20:08:14,030 | INFO    | SKIP (already recovered): CIPLA FY_2024_25
+2026-11-26 20:08:14,030 | INFO    | SKIP (already recovered): COALINDIA FY_2021_22
+2026-11-26 20:08:14,030 | INFO    | SKIP (already recovered): COALINDIA FY_2025_26
+2026-11-26 20:08:14,030 | INFO    | SKIP (already recovered): DRREDDY FY_2024_25
+2026-11-26 20:08:14,030 | INFO    | RECOVER M&M FY_2024_25 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:08:28,800 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 20:08:28,800 | INFO    | SKIP (already recovered): MAXHEALTH FY_2024_25
+2026-11-26 20:08:28,800 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:08:30,430 | INFO    |   -> SOURCE_BLOCKED | nestle.in returns HTTP 403 to scripted access (not worked around); no other official PDF found. NSE 
+2026-11-26 20:08:30,430 | INFO    | RECOVER NTPC FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:08:47,649 | INFO    |   -> RECOVERED_VERIFIED | Verified via COMPANY_IR.
+2026-11-26 20:08:47,649 | INFO    | SKIP (already recovered): POWERGRID FY_2024_25
+2026-11-26 20:08:47,649 | INFO    | SKIP (already recovered): TITAN FY_2024_25
+2026-11-26 20:08:47,649 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:08:47,652 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: Jio Financial Services was demerged from Reliance Industries in 2023 and listed in Aug 202
+2026-11-26 20:08:47,653 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:08:47,657 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: no separate listed-company annual report before FY2023-24 (listed Aug 2023). jfs.in could 
+2026-11-26 20:08:47,657 | INFO    | SKIP (already recovered): LT FY_2021_22
+2026-11-26 20:08:47,657 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:08:47,660 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2021) before changing to an April-March year; a calenda
+2026-11-26 20:08:47,661 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:08:47,664 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2022); that period does not match FY2022-23 (Apr-Mar) s
+2026-11-26 20:08:47,665 | INFO    | SKIP (already recovered): ONGC FY_2022_23
+2026-11-26 20:08:47,665 | INFO    | SKIP (already recovered): RELIANCE FY_2022_23
+2026-11-26 20:08:47,668 | INFO    | RECOVERY SUMMARY:
+recovery_status
+RECOVERED_VERIFIED            14
+NOT_AVAILABLE_AFTER_SEARCH     4
+RECOVERY_NOT_NEEDED            1
+SOURCE_BLOCKED                 1
+2026-11-26 20:10:11,446 | INFO    | RECOVER APOLLOHOSP FY_2025_26 (SUSPECT_NO_PDF_END_MARKER)
+2026-11-26 20:10:13,553 | INFO    |   -> RECOVERY_NOT_NEEDED | Only the REVISED report (#2) is truncated; the original report (#1) is complete and verified. Use #1
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): BAJAJFINSV FY_2024_25
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): BHARTIARTL FY_2025_26
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): CIPLA FY_2024_25
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): COALINDIA FY_2021_22
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): COALINDIA FY_2025_26
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): DRREDDY FY_2024_25
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): M&M FY_2024_25
+2026-11-26 20:10:13,553 | INFO    | SKIP (already recovered): MAXHEALTH FY_2024_25
+2026-11-26 20:10:13,553 | INFO    | RECOVER NESTLEIND FY_2025_26 (SUSPECT_SIZE_MISMATCH)
+2026-11-26 20:10:19,389 | INFO    |   -> RECOVERED_VERIFIED | Verified via BSE_FILING.
+2026-11-26 20:10:19,389 | INFO    | SKIP (already recovered): NTPC FY_2025_26
+2026-11-26 20:10:19,389 | INFO    | SKIP (already recovered): POWERGRID FY_2024_25
+2026-11-26 20:10:19,389 | INFO    | SKIP (already recovered): TITAN FY_2024_25
+2026-11-26 20:10:19,389 | INFO    | RECOVER JIOFIN FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:10:19,391 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: Jio Financial Services was demerged from Reliance Industries in 2023 and listed in Aug 202
+2026-11-26 20:10:19,391 | INFO    | RECOVER JIOFIN FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:10:19,393 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Verified: no separate listed-company annual report before FY2023-24 (listed Aug 2023). jfs.in could 
+2026-11-26 20:10:19,393 | INFO    | SKIP (already recovered): LT FY_2021_22
+2026-11-26 20:10:19,393 | INFO    | RECOVER NESTLEIND FY_2021_22 (MISSING_NOT_FOUND)
+2026-11-26 20:10:19,395 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2021) before changing to an April-March year; a calenda
+2026-11-26 20:10:19,396 | INFO    | RECOVER NESTLEIND FY_2022_23 (MISSING_NOT_FOUND)
+2026-11-26 20:10:19,397 | INFO    |   -> NOT_AVAILABLE_AFTER_SEARCH | Nestle India reported Jan-Dec (calendar year 2022); that period does not match FY2022-23 (Apr-Mar) s
+2026-11-26 20:10:19,397 | INFO    | SKIP (already recovered): ONGC FY_2022_23
+2026-11-26 20:10:19,397 | INFO    | SKIP (already recovered): RELIANCE FY_2022_23
+2026-11-26 20:10:19,399 | INFO    | RECOVERY SUMMARY:
+recovery_status
+RECOVERED_VERIFIED            15
+NOT_AVAILABLE_AFTER_SEARCH     4
+RECOVERY_NOT_NEEDED            1

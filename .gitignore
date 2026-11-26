@@ -1,0 +1,13 @@
+﻿# virtual env / caches
+.venv/
+__pycache__/
+*.pyc
+
+# raw annual report PDFs (4.6 GB, re-downloadable via the download/recovery scripts)
+data/raw/**/*.pdf
+
+# browser cookies - never commit
+data/raw/download_logs/cookies.txt
+
+# editor-local settings
+.vscode/
