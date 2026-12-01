@@ -20,6 +20,7 @@ Run:  .venv\\Scripts\\python.exe src\\valuation_app.py
 once before this so the CSVs/models it reads exist.)
 """
 
+import sys
 import tkinter as tk
 from tkinter import ttk
 from pathlib import Path
@@ -27,7 +28,8 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+# When packaged as an .exe (PyInstaller), the data/model files are unpacked next to the program.
+BASE_DIR = Path(sys._MEIPASS) if getattr(sys, "frozen", False) else Path(__file__).resolve().parent.parent
 COMPANIES_FILE = BASE_DIR / "data" / "processed" / "nifty50_companies_verified.csv"
 MARKET_FILE = BASE_DIR / "data" / "processed" / "market" / "live_market_data.csv"
 LABELED_FILE = BASE_DIR / "data" / "processed" / "ml" / "labeled_data.csv"
